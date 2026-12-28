@@ -1,0 +1,146 @@
+[
+  {
+    "id": "cultural",
+    "name": "Cultural",
+    "definition": "Cultural anthropology is the study of how people live today: what they believe, how they organize families and communities, and how they make sense of the world. Its best-known method is spending long stretches of time with a community and taking part in daily life.",
+    "questions": [
+      "How do families, friendships and communities work in different places?",
+      "What do people believe, and how do those beliefs shape what they do?",
+      "How do culture and power affect each other?"
+    ],
+    "branches": [
+      {
+        "name": "Medical anthropology",
+        "about": "How culture shapes health, illness and healing."
+      },
+      {
+        "name": "Environmental anthropology",
+        "about": "How people relate to land, ocean and climate."
+      },
+      {
+        "name": "Economic anthropology",
+        "about": "How people make, share, trade and value things."
+      },
+      {
+        "name": "Political anthropology",
+        "about": "How power, leadership and law work in different societies."
+      },
+      {
+        "name": "Cognitive and psychological anthropology",
+        "about": "How culture shapes the way people think, feel and learn."
+      },
+      {
+        "name": "Museum and visual anthropology",
+        "about": "How cultures are shown through objects, exhibits, photos and film."
+      }
+    ],
+    "title": "Cultural anthropology"
+  },
+  {
+    "id": "biological",
+    "name": "Biological",
+    "definition": "Biological anthropology, also called physical anthropology, is the study of humans as living things: how we evolved, how our bodies vary and adapt, and how we compare with other primates.",
+    "questions": [
+      "How did humans evolve, and who were our relatives?",
+      "Why do human bodies differ from place to place?",
+      "What can other primates teach us about ourselves?"
+    ],
+    "branches": [
+      {
+        "name": "Paleoanthropology",
+        "about": "Human evolution, studied through fossils and ancient tools."
+      },
+      {
+        "name": "Primatology",
+        "about": "The lives and behavior of monkeys, apes and other primates."
+      },
+      {
+        "name": "Forensic anthropology",
+        "about": "Identifying human remains, often to help solve legal cases."
+      },
+      {
+        "name": "Bioarchaeology",
+        "about": "What remains from archaeological sites say about past health and life."
+      },
+      {
+        "name": "Human biology",
+        "about": "How living people grow, adapt and vary."
+      },
+      {
+        "name": "Molecular anthropology",
+        "about": "Using DNA and proteins to trace human history."
+      }
+    ],
+    "title": "Biological anthropology"
+  },
+  {
+    "id": "linguistic",
+    "name": "Linguistic",
+    "definition": "Linguistic anthropology is the study of language as part of human life: how people use it, how it changes, and how it carries identity, knowledge and power.",
+    "questions": [
+      "How does the way we talk show who we are?",
+      "How do languages change, spread or disappear?",
+      "How do communities bring a language back?"
+    ],
+    "branches": [
+      {
+        "name": "Language documentation",
+        "about": "Recording how a language is spoken, often with its last fluent speakers."
+      },
+      {
+        "name": "Language revitalization",
+        "about": "Helping communities bring a language back into daily use, as with ʻŌlelo Hawaiʻi."
+      },
+      {
+        "name": "Sociolinguistics",
+        "about": "How speech varies with age, place, gender and group."
+      },
+      {
+        "name": "Historical linguistics",
+        "about": "How languages change over time and which ones are related."
+      },
+      {
+        "name": "Ethnography of communication",
+        "about": "The unspoken rules of who says what, to whom and how."
+      }
+    ],
+    "title": "Linguistic anthropology"
+  },
+  {
+    "id": "archaeology",
+    "name": "Archaeology",
+    "definition": "Archaeology is the study of past people through what they left behind, from stone tools and fishponds to buildings and buried trash.",
+    "questions": [
+      "How did people live before anyone wrote it down?",
+      "How did past communities use and change the land?",
+      "Who should care for ancestral places and belongings?"
+    ],
+    "branches": [
+      {
+        "name": "Indigenous and community archaeology",
+        "about": "Research led by or done together with the communities whose past it is."
+      },
+      {
+        "name": "Historical archaeology",
+        "about": "Times and places that also have written records."
+      },
+      {
+        "name": "Geoarchaeology",
+        "about": "Using earth science to study sites, soils and stone."
+      },
+      {
+        "name": "Maritime archaeology",
+        "about": "Shipwrecks and other sites in or near the water."
+      },
+      {
+        "name": "Zooarchaeology and archaeobotany",
+        "about": "Animal and plant remains, and what they say about food and environment."
+      },
+      {
+        "name": "Cultural resource management",
+        "about": "Finding and protecting sites before land is developed. Many archaeologists work in this area."
+      }
+    ],
+    "title": "Archaeology"
+  }
+]

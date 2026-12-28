@@ -1,0 +1,149 @@
+[
+  {
+    "year": "1871",
+    "title": "Tylor defines culture",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "In Primitive Culture, Edward Burnett Tylor describes culture as something people learn as members of a society. He also ranked societies from “savage” to “civilized”, an idea anthropologists later rejected."
+  },
+  {
+    "year": "1899",
+    "title": "Boas becomes a professor at Columbia",
+    "divisions": [
+      "all"
+    ],
+    "about": "Franz Boas trains a generation of students in all four divisions. The American four-field approach is closely tied to him."
+  },
+  {
+    "year": "1902",
+    "title": "The American Anthropological Association is founded",
+    "divisions": [
+      "all"
+    ],
+    "about": "It is still the main professional group for anthropologists in the United States."
+  },
+  {
+    "year": "1911",
+    "title": "Boas argues against racial ranking",
+    "divisions": [
+      "biological",
+      "linguistic"
+    ],
+    "about": "He publishes The Mind of Primitive Man, which challenges the idea that some races are superior, and the first volume of the Handbook of American Indian Languages."
+  },
+  {
+    "year": "1922",
+    "title": "Malinowski’s long fieldwork",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Bronisław Malinowski’s Argonauts of the Western Pacific, about the Trobriand Islands, helps make living with a community the standard way to do cultural research."
+  },
+  {
+    "year": "1928",
+    "title": "Coming of Age in Samoa",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Margaret Mead’s book about teenage girls in Samoa becomes a bestseller. Her conclusions are still debated."
+  },
+  {
+    "year": "1935",
+    "title": "Mules and Men",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Zora Neale Hurston, a student of Boas, publishes the Black folklore she collected in the American South, much of it from her own hometown."
+  },
+  {
+    "year": "1949",
+    "title": "Radiocarbon dating",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "Willard Libby’s team shows that carbon can reveal the age of things that were once alive. It changes archaeology completely."
+  },
+  {
+    "year": "1951",
+    "title": "A new physical anthropology",
+    "divisions": [
+      "biological"
+    ],
+    "about": "Sherwood Washburn calls on the field to stop sorting people into types and study evolution and adaptation instead."
+  },
+  {
+    "year": "1960",
+    "title": "Jane Goodall goes to Gombe",
+    "divisions": [
+      "biological"
+    ],
+    "about": "Her long study of wild chimpanzees in what is now Tanzania shows that they make and use tools."
+  },
+  {
+    "year": "1962",
+    "title": "The ethnography of speaking",
+    "divisions": [
+      "linguistic"
+    ],
+    "about": "Dell Hymes argues that anthropologists should study how people actually use language in daily life."
+  },
+  {
+    "year": "1969",
+    "title": "Custer Died for Your Sins",
+    "divisions": [
+      "all"
+    ],
+    "about": "Standing Rock Sioux writer Vine Deloria Jr. criticizes how anthropologists treat Native people, and pushes the field to rethink who its work is for."
+  },
+  {
+    "year": "1974",
+    "title": "Lucy is found",
+    "divisions": [
+      "biological"
+    ],
+    "about": "A 3.2-million-year-old Australopithecus afarensis skeleton in Ethiopia shows that our relatives walked upright long before they had big brains."
+  },
+  {
+    "year": "1976",
+    "title": "Hōkūleʻa sails to Tahiti",
+    "divisions": [
+      "cultural",
+      "archaeology"
+    ],
+    "about": "Navigator Mau Piailug guides the voyage without instruments, showing that Pacific ancestors could settle the islands on purpose. University of Hawaiʻi anthropologist Ben Finney helped start the project."
+  },
+  {
+    "year": "1983",
+    "title": "ʻAha Pūnana Leo is founded",
+    "divisions": [
+      "linguistic"
+    ],
+    "about": "Hawaiian language educators start the organization behind Hawaiian immersion preschools, which become a model for bringing a language back."
+  },
+  {
+    "year": "1990",
+    "title": "NAGPRA becomes law",
+    "divisions": [
+      "archaeology",
+      "biological"
+    ],
+    "about": "The Native American Graves Protection and Repatriation Act requires many U.S. museums and agencies to return ancestral remains and sacred objects to Native American tribes and Native Hawaiian organizations."
+  },
+  {
+    "year": "1999",
+    "title": "Decolonizing Methodologies",
+    "divisions": [
+      "all"
+    ],
+    "about": "Māori scholar Linda Tuhiwai Smith’s book asks who research serves and calls for research led by Indigenous people."
+  },
+  {
+    "year": "2010",
+    "title": "The Neanderthal genome",
+    "divisions": [
+      "biological"
+    ],
+    "about": "A draft genome shows that many people alive today carry some Neanderthal DNA."
+  }
+]

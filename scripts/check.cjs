@@ -24,7 +24,7 @@ const server = http.createServer((req, res) => {
   const browser = await chromium.launch();
   const problems = [];
   const pages = fs.readdirSync(root).filter((f) => f.endsWith('.html'));
-  for (const [size, width, height] of [['phone', 390, 844], ['computer', 1280, 800]]) {
+  await Promise.all([['phone', 390, 844], ['computer', 1280, 800]].map(async ([size, width, height]) => {
     const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 2 });
     const page = await context.newPage();
     page.setDefaultTimeout(8000);
@@ -38,6 +38,16 @@ const server = http.createServer((req, res) => {
     for (const f of pages) {
       await page.goto(base + f, { waitUntil: 'networkidle' });
       await snap(f.replace('.html', ''));
+    }
+    if (pages.includes('fit.html')) {
+      try {
+        await page.goto(`${base}fit.html`);
+        for (const radio of await page.locator('input[value=linguistic], input[value="2"]').all()) await radio.check();
+        await page.click('text=See my fit');
+        const top = await page.locator('.fit-result').innerText();
+        if (top !== 'Linguistic anthropology') problems.push(`${size}: wrong fit result: ${top}`);
+        await snap('fit-result');
+      } catch (e) { problems.push(`${size} fit quiz: ${e.message}`); }
     }
     if (pages.includes('quizzes.html')) {
       try {
@@ -63,7 +73,7 @@ const server = http.createServer((req, res) => {
       } catch (e) { problems.push(`${size} quiz test: ${e.message}`); }
     }
     await context.close();
-  }
+  }));
   await browser.close();
   server.close();
   console.log(problems.length ? `PROBLEMS\n${[...new Set(problems)].join('\n')}` : 'All good. Pictures are in .preview/');

@@ -1,0 +1,544 @@
+[
+  {
+    "code": "ANTH 112",
+    "title": "Box Office Archaeology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "How movies from the 1930s to now have shown archaeology, and what they get wrong."
+  },
+  {
+    "code": "ANTH 150",
+    "title": "Humankind Emerging",
+    "campus": "UH Hilo",
+    "divisions": [
+      "all"
+    ],
+    "about": "The big introduction to all four divisions, plus the methods and ethics of anthropology.",
+    "starter": true
+  },
+  {
+    "code": "ANTH 200",
+    "title": "Cultures of the World: Regional Survey",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Cultures of one part of the world. The region changes, from Oceania to Africa to South America."
+  },
+  {
+    "code": "ANTH 205",
+    "title": "Cultural Anthropology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Cultural and gender diversity, kinship, and how economies and politics work across cultures.",
+    "starter": true
+  },
+  {
+    "code": "ANTH 210",
+    "title": "Archaeology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "How archaeologists dig and analyze what they find, with a short tour of the ancient past.",
+    "starter": true
+  },
+  {
+    "code": "ANTH 215",
+    "title": "Human Evolution",
+    "campus": "UH Hilo",
+    "divisions": [
+      "biological"
+    ],
+    "about": "How humans evolved, our place among the primates, and how people adapt and vary.",
+    "starter": true
+  },
+  {
+    "code": "ANTH 221",
+    "title": "Intro to Language",
+    "campus": "UH Hilo",
+    "divisions": [
+      "linguistic"
+    ],
+    "about": "How language works in culture, society and the mind. Same as LING 221.",
+    "starter": true
+  },
+  {
+    "code": "ANTH 295",
+    "title": "Pacific Brown Bag Seminar Series",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "A one-credit weekly talk series on current research and issues in the Pacific."
+  },
+  {
+    "code": "ANTH 300",
+    "title": "Cultures of Oceania",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Peoples and cultures of Polynesia, Micronesia and Melanesia."
+  },
+  {
+    "code": "ANTH 310",
+    "title": "Contemporary Issues in Hawaiian Anthropology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology",
+      "cultural"
+    ],
+    "about": "The social and political side of Hawaiian archaeology, including descendant communities and Indigenous anthropology."
+  },
+  {
+    "code": "ANTH 315",
+    "title": "Ecological Anthropology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "How people relate to their natural environment, and the part culture plays."
+  },
+  {
+    "code": "ANTH 320",
+    "title": "Cross-Cultural Study of Women",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Women’s lives, roles and power in different societies."
+  },
+  {
+    "code": "ANTH 321",
+    "title": "Morphology and Syntax",
+    "campus": "UH Hilo",
+    "divisions": [
+      "linguistic"
+    ],
+    "about": "How words and sentences are built, using examples from many languages. Same as LING 321."
+  },
+  {
+    "code": "ANTH 323",
+    "title": "Cultural and Social Change",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "How and why cultures and societies change."
+  },
+  {
+    "code": "ANTH 324",
+    "title": "Culture, Sex and Gender",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "How gender systems and roles develop in different cultures."
+  },
+  {
+    "code": "ANTH 331",
+    "title": "Language in Culture and Society",
+    "campus": "UH Hilo",
+    "divisions": [
+      "linguistic"
+    ],
+    "about": "How language works in social and cultural life. Same as LING 331."
+  },
+  {
+    "code": "ANTH 347",
+    "title": "Pidgins and Creoles",
+    "campus": "UH Hilo",
+    "divisions": [
+      "linguistic"
+    ],
+    "about": "Where pidgins and creoles come from, including Hawaiʻi’s own Pidgin. Same as LING 347."
+  },
+  {
+    "code": "ANTH 354",
+    "title": "Filipino Culture",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Peoples and cultures of the Philippines, and Filipino life overseas."
+  },
+  {
+    "code": "ANTH 356",
+    "title": "Japan",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "How Japanese culture developed, with a focus on today."
+  },
+  {
+    "code": "ANTH 357",
+    "title": "Change in the Pacific",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Pacific Islanders today, and the social and political issues they face."
+  },
+  {
+    "code": "ANTH 358",
+    "title": "Japanese Immigrants",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "How Japanese immigrants adapted in new places, especially Hawaiʻi and Brazil."
+  },
+  {
+    "code": "ANTH 359",
+    "title": "Cross-Cultural Cosmology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "What religion is and how it works in different societies, including Hawaiʻi, Japan and China."
+  },
+  {
+    "code": "ANTH 370",
+    "title": "History of Anthropological Theory",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "The big ideas behind anthropology, with a focus on cultural and social anthropology."
+  },
+  {
+    "code": "ANTH 372",
+    "title": "Culture through Film",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Watching and questioning documentaries that describe a culture."
+  },
+  {
+    "code": "ANTH 373",
+    "title": "Performance Across Cultures",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Performance traditions from Asia, Africa, Europe and the Americas."
+  },
+  {
+    "code": "ANTH 374",
+    "title": "Dance and Music of Oceania",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Pacific music and dance, and how they keep changing."
+  },
+  {
+    "code": "ANTH 375",
+    "title": "Human Biological Variation",
+    "campus": "UH Hilo",
+    "divisions": [
+      "biological"
+    ],
+    "about": "How and why people’s genes and bodies vary around the world."
+  },
+  {
+    "code": "ANTH 380",
+    "title": "Origins of Agriculture",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "How people first came to grow plants, from archaeology and plant science."
+  },
+  {
+    "code": "ANTH 384",
+    "title": "Primatology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "biological"
+    ],
+    "about": "Our primate relatives, and what they show us about human biology and behavior."
+  },
+  {
+    "code": "ANTH 385",
+    "title": "Hawaiian and Pacific Prehistory",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "The archaeology of the Pacific before European contact, especially Polynesia and Hawaiʻi."
+  },
+  {
+    "code": "ANTH 386",
+    "title": "Hawaiian Culture Before 1819",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural",
+      "archaeology"
+    ],
+    "about": "Fishing, farming, politics and religion, drawing on early Hawaiian writers."
+  },
+  {
+    "code": "ANTH 387",
+    "title": "Modern Hawaiian Culture, 1819 to Present",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Change and continuity in Hawaiian culture from 1819 to today."
+  },
+  {
+    "code": "ANTH 388",
+    "title": "Pots, Bottles, and Shipwrecks",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "Historical archaeology, and how it can be used in Oceania."
+  },
+  {
+    "code": "ANTH 389",
+    "title": "Cultural Resource Management",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "The laws and practice of protecting cultural sites in Hawaiʻi."
+  },
+  {
+    "code": "ANTH 415",
+    "title": "Medical Anthropology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural",
+      "biological"
+    ],
+    "about": "Health, disease and medicine in Western and non-Western cultures."
+  },
+  {
+    "code": "ANTH 435",
+    "title": "Indigenous Issues in the Contemporary Pacific",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "A research seminar on sovereignty, climate change, militarism and more."
+  },
+  {
+    "code": "ANTH 445",
+    "title": "Ethnographic Field Techniques",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "How to do cultural fieldwork and learn from the people you work with."
+  },
+  {
+    "code": "ANTH 447",
+    "title": "Marine Anthropology: Fishers in Oceania",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Fishing communities and fisheries, with some local fieldwork."
+  },
+  {
+    "code": "ANTH 450",
+    "title": "Physical Anthropology Lab",
+    "campus": "UH Hilo",
+    "divisions": [
+      "biological"
+    ],
+    "about": "Hands-on methods for studying human biology in living people and skeletons."
+  },
+  {
+    "code": "ANTH 463",
+    "title": "Global Health in Evolutionary Perspective",
+    "campus": "UH Hilo",
+    "divisions": [
+      "biological"
+    ],
+    "about": "How humans and diseases evolved together, and how modern life changed our health."
+  },
+  {
+    "code": "ANTH 470",
+    "title": "Museology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "cultural",
+      "archaeology"
+    ],
+    "about": "Museum training, from exhibits to collections, with a trip to Lyman Museum."
+  },
+  {
+    "code": "ANTH 481",
+    "title": "Archaeometry",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "Lab science for archaeology, including soils, animal and plant remains, and dating."
+  },
+  {
+    "code": "ANTH 482",
+    "title": "Archaeological Research Methods",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "Survey, mapping, digging and lab work. Normally a 4 to 6 week summer course, like a field school."
+  },
+  {
+    "code": "ANTH 484",
+    "title": "Stone Tool Analysis",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "How stone tools were made, used and thrown away, including Hawaiian tools."
+  },
+  {
+    "code": "ANTH 485",
+    "title": "Applied Anthropology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "all"
+    ],
+    "about": "Using anthropology on real problems today, and the jobs it can lead to."
+  },
+  {
+    "code": "ANTH 486",
+    "title": "Zooarchaeology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "What animal remains say about people, animals and places. Hands-on lab work with skeletons."
+  },
+  {
+    "code": "ANTH 490",
+    "title": "Internship in Archaeology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "Real experience with a company, agency or organization doing archaeology."
+  },
+  {
+    "code": "ANTH 492",
+    "title": "Dynamic World of Anthropology",
+    "campus": "UH Hilo",
+    "divisions": [
+      "all"
+    ],
+    "about": "The final course for majors. Brings the four divisions together and looks at careers."
+  },
+  {
+    "code": "ANTH 210",
+    "title": "Archaeology",
+    "campus": "UH Mānoa",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "Mānoa’s introduction to archaeology."
+  },
+  {
+    "code": "ANTH 215",
+    "title": "Introduction to Biological Anthropology",
+    "campus": "UH Mānoa",
+    "divisions": [
+      "biological"
+    ],
+    "about": "Human evolution, primates, genetics, growth and adaptation. There is a lab to go with it, ANTH 215L."
+  },
+  {
+    "code": "ANTH 301",
+    "title": "Culture and Health",
+    "campus": "UH Mānoa",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "How culture and health shape each other."
+  },
+  {
+    "code": "ANTH 323",
+    "title": "Pacific Islands Archaeology",
+    "campus": "UH Mānoa",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "The archaeology of the Pacific Islands."
+  },
+  {
+    "code": "ANTH 384",
+    "title": "Skeletal Biology",
+    "campus": "UH Mānoa",
+    "divisions": [
+      "biological"
+    ],
+    "about": "The biology of the human skeleton."
+  },
+  {
+    "code": "ANTH 413",
+    "title": "Language and Gender",
+    "campus": "UH Mānoa",
+    "divisions": [
+      "linguistic"
+    ],
+    "about": "How language and gender connect."
+  },
+  {
+    "code": "ANTH 427",
+    "title": "Food, Health, and Society",
+    "campus": "UH Mānoa",
+    "divisions": [
+      "cultural",
+      "biological"
+    ],
+    "about": "What people eat, and what it means for health and society."
+  },
+  {
+    "code": "ANTH 458",
+    "title": "Forensic Anthropology",
+    "campus": "UH Mānoa",
+    "divisions": [
+      "biological"
+    ],
+    "about": "Working with human remains in legal cases. Take ANTH 215 and 215L first."
+  },
+  {
+    "code": "ANTH 464",
+    "title": "Hawaiian Archaeology",
+    "campus": "UH Mānoa",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "Hawaiian origins, early settlement, culture change and material culture."
+  },
+  {
+    "code": "ANTH 151",
+    "title": "Emerging Humanity",
+    "campus": "UH West Oʻahu and Leeward CC",
+    "divisions": [
+      "biological",
+      "archaeology"
+    ],
+    "about": "Human beginnings, from evolution to early societies."
+  },
+  {
+    "code": "ANTH 152",
+    "title": "Culture and Humanity",
+    "campus": "UH West Oʻahu and Leeward CC",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "An introduction to culture, including kinship, religion and globalization. Some sections are online."
+  }
+]

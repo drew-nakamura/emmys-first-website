@@ -1,11 +1,14 @@
 // The site's name and its tabs. Change them here and every page follows.
-export const SITE_NAME = 'Emmy’s Field Site';
+export const SITE_NAME = 'Hilo Anthropology Field Guide';
 export const TABS = [
   { id: 'home', label: 'Home', href: 'index.html' },
+  { id: 'fit', label: 'Find your fit', href: 'fit.html' },
+  { id: 'classes', label: 'Classes', href: 'classes.html' },
+  { id: 'field-schools', label: 'Field schools', href: 'field-schools.html' },
+  { id: 'research', label: 'Research', href: 'research.html' },
+  { id: 'history', label: 'History', href: 'history.html' },
   { id: 'news', label: 'News', href: 'news.html' },
   { id: 'quizzes', label: 'Quizzes', href: 'quizzes.html' },
-  { id: 'idea-1', label: 'Idea 1', href: 'idea-1.html' },
-  { id: 'idea-2', label: 'Idea 2', href: 'idea-2.html' },
 ];
 
 // Builds an element. Text is always inserted as plain text, never as HTML,
@@ -40,5 +43,7 @@ const current = document.body.dataset.tab;
 document.querySelector('#top').append(
   h('a', { class: 'brand', href: 'index.html' }, SITE_NAME),
   h('nav', { 'aria-label': 'Main' }, TABS.map((t) =>
-    h('a', { href: t.href, 'data-layer': t.id, 'aria-current': t.id === current ? 'page' : null }, t.label))),
+    h('a', { href: t.href, 'aria-current': t.id === current ? 'page' : null }, t.label))),
 );
+document.body.append(h('footer', { class: 'bedrock' },
+  h('p', {}, 'Made by a UH Hilo student. This is not an official University of Hawaiʻi website.')));

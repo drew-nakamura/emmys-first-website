@@ -1,0 +1,179 @@
+[
+  {
+    "name": "UH Mānoa archaeology field schools",
+    "place": "Hawaiʻi",
+    "divisions": [
+      "archaeology"
+    ],
+    "when": "Summer. Check the page for the next one.",
+    "about": "Past summers worked in Kaʻū, in Hawaiʻi Volcanoes National Park, on an ancient dryland farming system.",
+    "link": "https://anthropology.manoa.hawaii.edu/field-schools/",
+    "hawaii": true
+  },
+  {
+    "name": "UH Mānoa ethnographic field program",
+    "place": "Waialua, Oʻahu",
+    "divisions": [
+      "cultural"
+    ],
+    "when": "Weekends. Check the page for dates.",
+    "about": "Practice cultural fieldwork with a community on the North Shore.",
+    "link": "https://anthropology.manoa.hawaii.edu/field-schools/",
+    "hawaii": true
+  },
+  {
+    "name": "Hawaiʻi Indigenous Archaeology Field School",
+    "place": "Hawaiʻi Island",
+    "divisions": [
+      "archaeology"
+    ],
+    "when": "The last listed session was July 18 to August 8, 2026",
+    "about": "Open to all experience levels, including undergraduates.",
+    "link": "https://www.archaeological.org/fieldwork/hawaii-field-school-hoo-hou-ka-loko-bridging-past-present-and-future/",
+    "hawaii": true
+  },
+  {
+    "name": "Honouliuli field course, UH West Oʻahu",
+    "place": "Honouliuli National Historic Site, Oʻahu",
+    "divisions": [
+      "archaeology"
+    ],
+    "when": "Every other summer",
+    "about": "A three-week, three-credit course in field techniques at a World War II incarceration camp site.",
+    "link": "https://www.uhwestoahuonlineexhibitshonouliuli.com/national-historic-site",
+    "hawaii": true
+  },
+  {
+    "name": "Hilo Field Study",
+    "place": "UH Hilo College of Hawaiian Language",
+    "divisions": [
+      "linguistic"
+    ],
+    "when": "March 8 to 9, 2027. Separate sign-up.",
+    "about": "A two-day visit to see Hawaiian language work in Hilo, connected to a language documentation conference.",
+    "link": "https://ling.lll.hawaii.edu/sites/icldc/hilo-field-study/",
+    "hawaii": true
+  },
+  {
+    "name": "Koobi Fora Field School",
+    "place": "Kenya",
+    "divisions": [
+      "biological",
+      "archaeology"
+    ],
+    "when": "June 12 to July 25, 2027. Applications are open.",
+    "about": "Human origins fieldwork with George Washington University. Open to undergraduates.",
+    "link": "https://bioanth.org/news/koobi-fora-field-school-2027-application-now-open/"
+  },
+  {
+    "name": "Primate Behavior and Ecology",
+    "place": "Costa Rica",
+    "divisions": [
+      "biological"
+    ],
+    "when": "July 2 to 23, 2027. Apply by June 17.",
+    "about": "Learn to study wild primates. Tuition is listed at $3,000, not including flights.",
+    "link": "https://www.tayratravel.com/field-courses/primate-behavior-ecology"
+  },
+  {
+    "name": "Human origins field programs list",
+    "place": "Several countries",
+    "divisions": [
+      "biological"
+    ],
+    "when": "Many deadlines are early in the year",
+    "about": "The Smithsonian’s list of field schools and opportunities for college students.",
+    "link": "https://humanorigins.si.edu/education/college-students"
+  },
+  {
+    "name": "Off the Beaten Track",
+    "place": "Gozo, Malta",
+    "divisions": [
+      "cultural"
+    ],
+    "when": "June 21 to July 10, 2027. Application details to come.",
+    "about": "A cultural anthropology field school on a small Mediterranean island.",
+    "link": "https://anthropologyfieldschool.org/"
+  },
+  {
+    "name": "CIFAS Field School",
+    "place": "New York City, USA",
+    "divisions": [
+      "cultural"
+    ],
+    "when": "July 19 to 30, 2027",
+    "about": "Two weeks of training in ethnographic methods. Tuition is listed at $1,700.",
+    "link": "https://www.cifas.us/field-school"
+  },
+  {
+    "name": "Archiving the Present Summer School",
+    "place": "Bengaluru, India",
+    "divisions": [
+      "linguistic"
+    ],
+    "when": "Late April to mid-May 2027",
+    "about": "Training in recording and archiving endangered languages. Check who can apply.",
+    "link": "https://www.eldp.net/"
+  },
+  {
+    "name": "Barunga Community Archaeology",
+    "place": "Northern Territory, Australia",
+    "divisions": [
+      "archaeology",
+      "cultural"
+    ],
+    "when": "July 18 to 31, 2027",
+    "about": "Indigenous archaeology, done with the Barunga community.",
+    "link": "https://ifrglobal.org/program/australia-barunga-community-archaeology/"
+  },
+  {
+    "name": "Yangguanzhai Excavation",
+    "place": "Near Xiʼan, China",
+    "divisions": [
+      "archaeology"
+    ],
+    "when": "June 20 to July 26, 2027",
+    "about": "Dig at a Neolithic site and learn to study animal bones.",
+    "link": "https://ifrglobal.org/program/china-yangguanzhai/"
+  },
+  {
+    "name": "Monastic Midlands Excavation",
+    "place": "Ireland",
+    "divisions": [
+      "archaeology"
+    ],
+    "when": "Two sessions between June 20 and August 14, 2027",
+    "about": "Dig at early medieval monasteries.",
+    "link": "https://ifrglobal.org/program/ireland-monastic-midlands-summer/"
+  },
+  {
+    "name": "University of Georgia Archaeology Field School",
+    "place": "Georgia, USA",
+    "divisions": [
+      "archaeology"
+    ],
+    "when": "May 17 to June 28, 2027. Apply by February 1.",
+    "about": "Run together with the Muscogee (Creek) Nation.",
+    "link": "https://anthropology.uga.edu/archaeology-field-school"
+  },
+  {
+    "name": "Indiana University Archaeology Field School",
+    "place": "Southwest USA",
+    "divisions": [
+      "archaeology"
+    ],
+    "when": "May 22 to July 2, 2027",
+    "about": "Six weeks with Indiana University and Western New Mexico University.",
+    "link": "https://anthropology.indiana.edu/undergraduate/field-schools/archaeology.html"
+  },
+  {
+    "name": "NMSU Archaeological Field School",
+    "place": "New Mexico, USA",
+    "divisions": [
+      "archaeology"
+    ],
+    "when": "Apply by March 15, 2027",
+    "about": "You don’t have to be a New Mexico State student to apply.",
+    "link": "https://anthropology.nmsu.edu/projects/field-school.html"
+  }
+]

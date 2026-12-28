@@ -1,0 +1,178 @@
+{
+  "picks": [
+    {
+      "question": "You have a free Saturday. What sounds best?",
+      "options": [
+        {
+          "division": "archaeology",
+          "text": "Hiking to an old site and imagining who lived there"
+        },
+        {
+          "division": "cultural",
+          "text": "Going to a festival or gathering you’ve never been to"
+        },
+        {
+          "division": "biological",
+          "text": "Watching animals and noticing how they act"
+        },
+        {
+          "division": "linguistic",
+          "text": "Learning phrases in a new language"
+        }
+      ]
+    },
+    {
+      "question": "Which class project would you choose?",
+      "options": [
+        {
+          "division": "biological",
+          "text": "Comparing casts of ancient skulls"
+        },
+        {
+          "division": "linguistic",
+          "text": "Recording how different generations talk"
+        },
+        {
+          "division": "archaeology",
+          "text": "Mapping a site and sorting what was found"
+        },
+        {
+          "division": "cultural",
+          "text": "Interviewing people about a tradition"
+        }
+      ]
+    },
+    {
+      "question": "What do you notice first when you travel?",
+      "options": [
+        {
+          "division": "linguistic",
+          "text": "The way people talk and the words on signs"
+        },
+        {
+          "division": "archaeology",
+          "text": "Old buildings and ruins"
+        },
+        {
+          "division": "cultural",
+          "text": "How people eat, greet and treat each other"
+        },
+        {
+          "division": "biological",
+          "text": "How people and animals are adapted to the place"
+        }
+      ]
+    },
+    {
+      "question": "Pick a documentary.",
+      "options": [
+        {
+          "division": "cultural",
+          "text": "A year in the life of one small community"
+        },
+        {
+          "division": "biological",
+          "text": "The search for our earliest ancestors"
+        },
+        {
+          "division": "linguistic",
+          "text": "The last speakers of a language, and the kids learning it"
+        },
+        {
+          "division": "archaeology",
+          "text": "A lost city found under the forest"
+        }
+      ]
+    },
+    {
+      "question": "Which question bugs you the most?",
+      "options": [
+        {
+          "division": "archaeology",
+          "text": "What happened here a thousand years ago?"
+        },
+        {
+          "division": "linguistic",
+          "text": "Why do some words not translate?"
+        },
+        {
+          "division": "biological",
+          "text": "Why are human bodies the way they are?"
+        },
+        {
+          "division": "cultural",
+          "text": "Why do people believe such different things?"
+        }
+      ]
+    },
+    {
+      "question": "Where would you be happiest working?",
+      "options": [
+        {
+          "division": "biological",
+          "text": "In a lab with bones, DNA or microscopes"
+        },
+        {
+          "division": "cultural",
+          "text": "In a community, talking with people every day"
+        },
+        {
+          "division": "archaeology",
+          "text": "Outside, digging and getting dirty"
+        },
+        {
+          "division": "linguistic",
+          "text": "With recordings, stories and old texts"
+        }
+      ]
+    },
+    {
+      "question": "Which skill would you love to have?",
+      "options": [
+        {
+          "division": "linguistic",
+          "text": "Hearing tiny differences in how people speak"
+        },
+        {
+          "division": "biological",
+          "text": "Reading a skeleton like a story"
+        },
+        {
+          "division": "cultural",
+          "text": "Making anyone feel comfortable enough to open up"
+        },
+        {
+          "division": "archaeology",
+          "text": "Spotting a tool that looks like a plain rock"
+        }
+      ]
+    },
+    {
+      "question": "A friend shows you a family heirloom. What do you ask?",
+      "options": [
+        {
+          "division": "cultural",
+          "text": "What does it mean to your family?"
+        },
+        {
+          "division": "archaeology",
+          "text": "How old is it, and how was it made?"
+        },
+        {
+          "division": "linguistic",
+          "text": "What is it called, and where does that word come from?"
+        },
+        {
+          "division": "biological",
+          "text": "What do you know about your ancestors’ health and origins?"
+        }
+      ]
+    }
+  ],
+  "statements": [
+    "I like hearing how other people see the world, even when I disagree.",
+    "I don’t mind questions that have more than one good answer.",
+    "I would be okay reading and writing a lot about topics I care about.",
+    "I’m curious about why people do things the way they do."
+  ]
+}

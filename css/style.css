@@ -10,10 +10,11 @@
   --soft-ink: #4a5c66;
   --line: #b9ccd4;
   --home: #1f6f8b;
-  --news: #5c6f2a;
-  --quizzes: #e0a030;
-  --idea-1: #a3452c;
-  --idea-2: #54352c;
+  /* One color per division, used everywhere that division appears */
+  --cultural: #e0a030;
+  --biological: #5c6f2a;
+  --linguistic: #a3452c;
+  --archaeology: #54352c;
   --bedrock: #2b2a2e;
   --page: min(100% - 2.5rem, 62rem);
 }
@@ -31,28 +32,25 @@ nav { display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
 nav a { text-decoration: none; padding: .55rem 0 .3rem; border-bottom: 4px solid transparent; }
 nav a:hover { border-color: var(--line); }
 nav a[aria-current] { font-weight: 700; border-color: var(--home); }
-nav a[aria-current][data-layer=news] { border-color: var(--news); }
-nav a[aria-current][data-layer=quizzes] { border-color: var(--quizzes); }
-nav a[aria-current][data-layer=idea-1] { border-color: var(--idea-1); }
-nav a[aria-current][data-layer=idea-2] { border-color: var(--idea-2); }
+
+/* Division colors */
+.cultural { --soil: var(--cultural); --on-soil: var(--ink); }
+.biological { --soil: var(--biological); --on-soil: #fff; }
+.linguistic { --soil: var(--linguistic); --on-soil: #fff; }
+.archaeology { --soil: var(--archaeology); --on-soil: #fff; }
 
 /* Home */
 .hero { width: var(--page); margin: 0 auto; padding: clamp(2.5rem, 8vw, 5.5rem) 0 clamp(3.5rem, 9vw, 6rem); }
-.hero h1 { font-size: clamp(2.8rem, 9vw, 6rem); max-width: 11ch; }
-.hero p { max-width: 34rem; font-size: 1.2rem; margin: 0; }
-.layer { position: relative; display: block; text-decoration: none; background: var(--soil); color: #fff; }
+.hero h1 { font-size: clamp(2.8rem, 9vw, 6rem); max-width: 13ch; }
+.hero p { max-width: 36rem; font-size: 1.2rem; margin: 0 0 1.5rem; }
+.layer { position: relative; display: block; text-decoration: none; background: var(--soil); color: var(--on-soil); }
 .layer .edge { position: absolute; left: 0; bottom: calc(100% - 1px); width: 100%; height: 32px; fill: var(--soil); }
 .layer-text { width: var(--page); margin: 0 auto; padding: 1.6rem 0 3.6rem; }
 .layer h2 { font-size: clamp(1.8rem, 5vw, 2.8rem); margin: 0 0 .3rem; }
 .layer p { margin: 0; max-width: 40rem; }
 .layer:hover h2, .layer:focus-visible h2 { text-decoration: underline; text-decoration-thickness: 3px; }
-.layer:focus-visible { outline-color: #fff; outline-offset: -8px; }
-.layer.news { --soil: var(--news); }
-.layer.quizzes { --soil: var(--quizzes); color: var(--ink); }
-.layer.idea-1 { --soil: var(--idea-1); }
-.layer.idea-2 { --soil: var(--idea-2); }
-.bedrock { flex: 1; min-height: 5rem; }
-.home .bedrock { background: var(--bedrock); color: #fff; }
+.layer:focus-visible { outline-color: var(--on-soil); outline-offset: -8px; }
+.bedrock { background: var(--bedrock); color: #fff; margin-top: auto; }
 .bedrock p { width: var(--page); margin: 0 auto; padding: 1.5rem 0 2.5rem; font-size: .95rem; }
 
 /* Inside pages */
@@ -99,3 +97,54 @@ tbody th { font-weight: 400; min-width: 14rem; }
 .right { color: #2f6330; font-weight: 700; }
 .wrong { color: #9c2414; }
 tfoot th, tfoot td { font-weight: 700; border: 0; }
+
+/* Division pages and lists */
+.lead { font-size: 1.15rem; max-width: 42rem; }
+.group { font-size: clamp(1.5rem, 4vw, 2rem); margin: 2.5rem 0 1rem; }
+.banner { background: var(--soil); color: var(--on-soil); }
+.banner > div { width: var(--page); margin: 0 auto; padding: clamp(2rem, 6vw, 4rem) 0; }
+.banner p { font-size: 1.2rem; max-width: 42rem; margin: 0; }
+div.page { width: var(--page); margin: 0 auto; padding: 0 0 3rem; }
+.asks { padding-left: 1.2rem; max-width: 42rem; font-size: 1.1rem; }
+.asks li { margin: .4rem 0; }
+.branches { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.25rem 2.5rem; }
+.branches dt { font-weight: 700; }
+.branches dd { margin: 0; }
+.cards { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18.5rem), 1fr)); gap: 1rem; }
+.card { background: var(--paper); border-radius: 10px; padding: 1.1rem 1.2rem 1.2rem; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.card h3 { font: 700 1.25rem/1.2 Bricolage, system-ui, sans-serif; margin: .2rem 0 .5rem; }
+.card p { margin: 0 0 .8rem; }
+.card .meta { margin: 0; }
+.card .when { font-weight: 700; }
+.card .tags { margin-top: auto; }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+.tag { background: var(--soil); color: var(--on-soil); font-size: .9rem; font-weight: 700; line-height: 1.3; padding: .25rem .6rem; border-radius: 5px; text-decoration: none; }
+a.tag:hover { text-decoration: underline; }
+.tag.all { background: var(--ink); color: #fff; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0 0; }
+.filter { --soil: var(--ink); font: inherit; font-weight: 700; cursor: pointer; color: var(--ink); background: var(--paper); border: 2px solid var(--soil); border-radius: 8px; padding: .45rem .9rem; }
+.filter.cultural { --soil: var(--cultural); }
+.filter.biological { --soil: var(--biological); }
+.filter.linguistic { --soil: var(--linguistic); }
+.filter.archaeology { --soil: var(--archaeology); }
+.filter[aria-pressed=true] { background: var(--soil); color: var(--on-soil, #fff); }
+
+/* Find your fit */
+.fit-result:focus { outline: none; }
+.bars { list-style: none; padding: 0; margin: 0; max-width: 42rem; }
+.bars li { display: grid; grid-template-columns: 8.5rem 1fr 4rem; align-items: center; gap: .8rem; margin: .7rem 0; }
+.track { background: #fff; border-radius: 5px; height: 1.3rem; overflow: hidden; }
+.fill { display: block; height: 100%; background: var(--soil); }
+
+/* History */
+.timeline { list-style: none; padding: 0; margin: 2rem 0 0; }
+.timeline li { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; border-top: 1.5px solid var(--line); padding: 1.4rem 0; }
+.timeline .year { font: 750 1.6rem/1.1 Bricolage, system-ui, sans-serif; margin: 0; }
+.timeline h2 { font-size: 1.4rem; margin: 0 0 .4rem; }
+.timeline p { max-width: 40rem; margin: 0 0 .7rem; }
+@media (max-width: 36rem) {
+  .timeline li { grid-template-columns: 1fr; gap: .4rem; }
+  .bars li { grid-template-columns: 1fr auto; }
+  .bars .track { grid-row: 2; grid-column: 1 / -1; }
+}
+main.page > .meta + .button { margin-top: 1.25rem; }

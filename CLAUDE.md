@@ -1,10 +1,13 @@
-# Emmy's website
+# Hilo Anthropology Field Guide (Emi's website)
 
-An anthropology website for Emmy and her friends: news, quizzes, and empty tabs for her next ideas.
+An anthropology website Emi is making for students at her school, the University of Hawaiʻi at Hilo
+(UH Hilo), and anyone curious about the field. It is built around the four divisions of anthropology:
+cultural, biological, linguistic and archaeology. Her name is spelled **Emi**. The repository and web
+address still say "emmys", which only Drew can change; the link would change with it.
 
 ## Who you're working with
 
-Assume the person prompting is **Emmy** unless they say otherwise. This is her site and her decisions.
+Assume the person prompting is **Emi** unless they say otherwise. This is her site and her decisions.
 She has no coding experience and is new to AI tools. She will describe how things should look, what
 she wants to do on the site, and what tools it should have. She will not mention files, code or git.
 Her friend **Drew** set this up and handles accounts and settings.
@@ -42,8 +45,10 @@ Let her pick, and don't push the Drew option. If she skips it, build the other o
 6. **Put it online when she says yes** ("yes", "looks good", "publish it"). If her request already said
    to put it online, skip the question. Commit, push to `main`, wait for the "Publish website" run to
    succeed, then give her the link and say she may need to refresh. If you can't push to `main`, open a
-   pull request and merge it yourself. Drew agreed to both; Emmy never needs to
+   pull request and merge it yourself. Drew agreed to both; Emi never needs to
    handle a pull request. If neither works, say plainly that it is not online yet and what is needed.
+
+While waiting for her answer, save the work on a branch called `draft` so it can't be lost.
 
 Never say something is online until the publish run has succeeded.
 
@@ -51,7 +56,7 @@ Never say something is online until the publish run has succeeded.
 with a new commit (`git revert`), never by rewriting history. Tell her nothing is lost.
 
 **If she asks what she can do**, offer three or four examples that fit the site as it is now, such as
-"change the colors", "turn Idea 1 into a photo wall" or "add a quiz about Ancient Egypt".
+"change the colors", "add a map of the field schools" or "add a quiz about Ancient Egypt".
 
 **If something is impossible or costs money**, say so simply and offer the closest free option.
 
@@ -60,7 +65,9 @@ with a new commit (`git revert`), never by rewriting history. Tell her nothing i
 - Removing a tab, a feature, or anything she or her friends made. Say exactly what will disappear.
 - Anything that costs money or needs a new account. That also goes through Drew (see above).
 - Putting anyone's personal details or photos on the site. **The site and all its files are public.**
-  Use first names or nicknames only. No last names, schools, addresses, phone numbers or emails.
+  Use first names or nicknames only. No last names, addresses, phone numbers or emails. Emi chose to
+  feature UH Hilo as a topic, but don't put her name next to her school. Professors may be named for
+  their published work.
 
 Never put passwords or secret keys in this repository.
 
@@ -68,6 +75,11 @@ Never put passwords or secret keys in this repository.
 
 - Never invent news, quotes, dates, sources or facts. Every story links to a real article you found.
 - Check quiz answers you write yourself. One option must be clearly right.
+- Classes, field schools and UH research must come from an official page you found. If you can't confirm
+  a detail, leave it out and tell Emi. Never guess a class number, date, price or deadline.
+- This is a student site, not UH's. Keep the "not an official" line in the footer and don't use UH logos
+  unless Emi says the department has adopted the site.
+- Use ʻokina and kahakō in Hawaiian words (Hawaiʻi, Mānoa, ʻŌlelo).
 - Write summaries in your own words. Use only images that are free to use, with credit.
 - Write about living cultures and communities with respect: use the names people use for themselves,
   avoid words like "primitive" or "exotic", and don't use sacred objects or human remains as decoration.
@@ -80,7 +92,10 @@ unless a request truly can't be done without more.
 | To change | Edit |
 |---|---|
 | Site name | `js/site.js`, the `<title>`s, the `index.html` heading, `manifest.webmanifest` |
-| Tabs | `js/site.js` (`TABS`), the page's own `.html` file, its layer in `index.html` |
+| Tabs | `js/site.js` (`TABS`), the page's own `.html` file, and any link to it |
+| The four divisions, their definitions and branches | `data/divisions.json` (shown by `js/division.js`) |
+| Classes, field schools, research, history | `data/classes.json`, `data/field-schools.json`, `data/research.json`, `data/history.json` |
+| The "Find your fit" quiz | `data/fit.json` (questions), `js/fit.js` (results) |
 | Colors, fonts, spacing | `css/style.css` (colors are named at the top) |
 | Where news comes from | `data/news-sources.json` (RSS feeds) |
 | Which collected stories are kept | the word lists in `scripts/fetch-news.mjs` |
@@ -89,11 +104,12 @@ unless a request truly can't be done without more.
 | Quiz pages | `js/quizzes.js` |
 | Where quizzes and scores are saved | `js/store.js` |
 
-- **The look:** a dig site seen from the side. Sky on top, and each tab is a soil layer with its own
-  color, also used to underline that tab in the menu. New tabs get a layer and a color. If Emmy wants a
-  different look, hers wins; update this line.
-- **Idea 1 and Idea 2** are empty tabs waiting for her. When she picks one, rename its file, tab, layer,
-  color name and title together.
+- **The look:** a dig site seen from the side. Sky on top, and each division is a soil layer with its own
+  color. That color marks the division everywhere on the site. If Emi wants a different look, hers
+  wins; update this line.
+- In the data files, `divisions` lists one or more of `cultural`, `biological`, `linguistic`,
+  `archaeology`, or just `all`. Adding an entry updates its own tab and the matching division pages.
+- Field school dates go out of date. If the listings look old, offer to refresh them.
 - Links between files must be relative (`news.html`, not `/news.html`), because the site lives in a subfolder.
 - Build page content with `h()` from `js/site.js`. Never put visitor-typed text in `innerHTML`.
 - Text must stay readable on its background, and everything must work on a phone.
@@ -107,7 +123,7 @@ stuck, check the Actions page, then turn the workflow back on or fix the feed.
 ## Sharing between friends (not set up yet)
 
 Quizzes and scores are saved only in the browser they were made in. Friends on other phones can't see
-them, and clearing the browser deletes them. Never tell Emmy otherwise. GitHub Pages can't store data,
+them, and clearing the browser deletes them. Never tell Emi otherwise. GitHub Pages can't store data,
 so sharing, posting and uploads all need a database.
 
 If she asks for anything that has to reach other people's screens (shared scores, history, posts,
@@ -127,6 +143,6 @@ The plan for option 2 is a free Supabase project, replacing the functions in `js
 - Its public ("anon" or "publishable") key may go in this repository. The service or secret key never may.
 - Turn on row level security for every table. Only signed-in or invited friends may read or write, and
   people may change or delete only their own things.
-- Free projects pause after about a week without use; tell Emmy so it doesn't surprise her.
+- Free projects pause after about a week without use; tell Emi so it doesn't surprise her.
 - Set `shared: true` in the store so the "this device only" note goes away, test with two separate
   browsers, and update this section.

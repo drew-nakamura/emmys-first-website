@@ -1,6 +1,6 @@
 {
-  "name": "Emmy's Field Site",
-  "short_name": "Field Site",
+  "name": "Hilo Anthropology Field Guide",
+  "short_name": "Anthro Guide",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
