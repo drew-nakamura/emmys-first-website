@@ -83,6 +83,7 @@ unless a request truly can't be done without more.
 | Tabs | `js/site.js` (`TABS`), the page's own `.html` file, its layer in `index.html` |
 | Colors, fonts, spacing | `css/style.css` (colors are named at the top) |
 | Where news comes from | `data/news-sources.json` (RSS feeds) |
+| Which collected stories are kept | the word lists in `scripts/fetch-news.mjs` |
 | Hand-picked stories | `data/news.json` (`date` is `YYYY-MM-DD` or `YYYY-MM`) |
 | Built-in quizzes | `data/quizzes.json` (`answer` counts from 0) |
 | Quiz pages | `js/quizzes.js` |

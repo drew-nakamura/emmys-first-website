@@ -27,6 +27,12 @@ export function parseFeed(xml, source) {
   });
 }
 
+// The feeds also carry dinosaurs, plants and animals. Keep only stories that mention people.
+const ABOUT_PEOPLE = /\b(humans?|humanity|people|peoples|person|hominins?|hominids?|homo|neanderthals?|denisovans?|australopith\w*|anthropolog\w*|archaeolog\w*|ancestors?|indigenous|cultur\w*|civili[sz]ations?|societ\w+|languages?|rituals?|burials?|buried|tombs?|graves?|mumm\w+|pottery|artifacts?|stone tools?|cave art|rock art|villages?|cit(?:y|ies)|empires?|kings?|queens?|pharaohs?|romans?|egypt\w*|maya\w*|inca\w*|aztecs?|vikings?|medieval|bronze age|iron age|stone age|neolithic|hunter-gatherers?|farmers?|settlements?|stonehenge|monuments?|shipwrecks?|coins?|temples?|scrolls?|manuscripts?|women|men|children)\b/i;
+const NOT_PEOPLE = /\b(dinosaurs?|t\. rex|tyrannosaur\w*|sauropods?|pterosaurs?|trilobites?|amber|worms?|snails?|scorpions?|insects?|(?<![\d.])[1-9]\d+[- ]million[- ]years?)\b/i;
+export const isAnthropology = ({ title, summary }) =>
+  ABOUT_PEOPLE.test(`${title} ${summary}`) && !NOT_PEOPLE.test(title);
+
 export function merge(...lists) {
   const seen = new Set();
   return lists.flat()
@@ -59,5 +65,5 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
       fresh.push(...items);
     } catch (e) { console.log(`::warning::${url} failed: ${e.message}`); }
   }
-  await writeFile('data/news.json', `${JSON.stringify({ items: merge(fresh, saved, live) }, null, 2)}\n`);
+  await writeFile('data/news.json', `${JSON.stringify({ items: merge(saved, [...fresh, ...live].filter(isAnthropology)) }, null, 2)}\n`);
 }
