@@ -1,0 +1,22 @@
+/* Museum poster: huge type, flat bright blocks */
+@font-face { font-family: 'Archivo Black'; src: url(fonts/archivo-black-latin.woff2) format('woff2'); font-weight: 400; font-display: swap;  }
+@font-face { font-family: 'Archivo Black'; src: url(fonts/archivo-black-latin-ext.woff2) format('woff2'); font-weight: 400; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
+
+:root { --sky: #fff; --paper: #f1f1ef; --ink: #111; --soft-ink: #555; --line: #111; --home: #1f4fd8; --bedrock: #111;
+  --cultural: #ffc629; --biological: #0d8a5f; --linguistic: #d12f25; --archaeology: #1f4fd8; }
+.biological { --soil: #0b7a54; }
+h1, h2, .brand, .big-score, .card h3, .timeline .year { font-family: 'Archivo Black', system-ui, sans-serif; font-weight: 400; letter-spacing: 0; }
+
+h1, h2, .brand { letter-spacing: -.03em; }
+#top { border-bottom: 4px solid #111; }
+.home main { display: grid; grid-template-columns: repeat(4, 1fr); }
+.hero { grid-column: 1 / -1; padding: 2.5rem 0 3rem; }
+.hero h1 { font-size: clamp(3rem, 11.5vw, 9rem); line-height: .88; max-width: none; }
+.edge { display: none; }
+.layer { min-height: 26rem; display: flex; align-items: flex-end; }
+.layer-text { width: auto; margin: 0; padding: 1.5rem; }
+.layer h2 { font-size: clamp(1.5rem, 2.5vw, 2.3rem); }
+.banner h1 { font-size: clamp(2.6rem, 9vw, 7rem); line-height: .9; }
+.card, .button, .filter, .tag, .note, input:not([type=radio]) { border-radius: 0; }
+@media (max-width: 52rem) { .home main { grid-template-columns: 1fr 1fr; } .layer { min-height: 13rem; } }
+@media (max-width: 26rem) { .layer h2 { font-size: 1.45rem; } .layer-text { padding: 1rem; } }

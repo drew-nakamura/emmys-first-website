@@ -2,6 +2,11 @@
 @font-face { font-family: Atkinson; src: url(../fonts/atkinson-400.woff2) format('woff2'); font-weight: 400; font-display: swap; }
 @font-face { font-family: Atkinson; src: url(../fonts/atkinson-700.woff2) format('woff2'); font-weight: 700; font-display: swap; }
 
+/* The letters with kahakō (ā, ē, ī, ō, ū) */
+@font-face { font-family: Bricolage; src: url(../fonts/bricolage-ext.woff2) format('woff2'); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
+@font-face { font-family: Atkinson; src: url(../fonts/atkinson-400-ext.woff2) format('woff2'); font-weight: 400; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
+@font-face { font-family: Atkinson; src: url(../fonts/atkinson-700-ext.woff2) format('woff2'); font-weight: 700; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
+
 /* The look: a dig site seen from the side. Sky on top, each tab is a layer of soil. */
 :root {
   --sky: #dcebf0;
@@ -16,7 +21,7 @@
   --linguistic: #a3452c;
   --archaeology: #54352c;
   --bedrock: #2b2a2e;
-  --page: min(100% - 2.5rem, 62rem);
+  --page: min(100% - 2.5rem, 66rem);
 }
 * { box-sizing: border-box; }
 html { color-scheme: light; }
@@ -28,7 +33,7 @@ a { color: inherit; text-underline-offset: .18em; }
 
 #top { width: var(--page); margin: 0 auto; padding: 1rem 0; padding-top: max(1rem, env(safe-area-inset-top)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; }
 .brand { font-weight: 750; font-size: 1.2rem; text-decoration: none; }
-nav { display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1rem; }
 nav a { text-decoration: none; padding: .55rem 0 .3rem; border-bottom: 4px solid transparent; }
 nav a:hover { border-color: var(--line); }
 nav a[aria-current] { font-weight: 700; border-color: var(--home); }
@@ -148,3 +153,4 @@ a.tag:hover { text-decoration: underline; }
   .bars .track { grid-row: 2; grid-column: 1 / -1; }
 }
 main.page > .meta + .button { margin-top: 1.25rem; }
+.cards:empty { display: none; }

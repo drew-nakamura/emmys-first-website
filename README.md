@@ -1,4 +1,4 @@
-# Hilo Anthropology Field Guide
+# UH Hilo Anthropology Guide
 
 The four divisions of anthropology, with classes, field schools, research and quizzes. Made by Emi with Claude Code.
 

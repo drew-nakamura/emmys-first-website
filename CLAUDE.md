@@ -1,4 +1,4 @@
-# Hilo Anthropology Field Guide (Emi's website)
+# UH Hilo Anthropology Guide (Emi's website)
 
 An anthropology website Emi is making for students at her school, the University of Hawaiʻi at Hilo
 (UH Hilo), and anyone curious about the field. It is built around the four divisions of anthropology:
@@ -65,7 +65,8 @@ with a new commit (`git revert`), never by rewriting history. Tell her nothing i
 - Removing a tab, a feature, or anything she or her friends made. Say exactly what will disappear.
 - Anything that costs money or needs a new account. That also goes through Drew (see above).
 - Putting anyone's personal details or photos on the site. **The site and all its files are public.**
-  Use first names or nicknames only. No last names, addresses, phone numbers or emails. Emi chose to
+  Use first names or nicknames only. No last names, addresses, phone numbers or emails
+  (the club's public address, kpac@hawaii.edu, is fine). Emi chose to
   feature UH Hilo as a topic, but don't put her name next to her school. Professors may be named for
   their published work.
 
@@ -95,6 +96,8 @@ unless a request truly can't be done without more.
 | Tabs | `js/site.js` (`TABS`), the page's own `.html` file, and any link to it |
 | The four divisions, their definitions and branches | `data/divisions.json` (shown by `js/division.js`) |
 | Classes, field schools, research, history | `data/classes.json`, `data/field-schools.json`, `data/research.json`, `data/history.json` |
+| Club events | `data/club-events.json` (format is at the top of `js/club.js`; past events hide themselves) |
+| The rest of the Club page | `club.html` |
 | The "Find your fit" quiz | `data/fit.json` (questions), `js/fit.js` (results) |
 | Colors, fonts, spacing | `css/style.css` (colors are named at the top) |
 | Where news comes from | `data/news-sources.json` (RSS feeds) |
@@ -107,6 +110,9 @@ unless a request truly can't be done without more.
 - **The look:** a dig site seen from the side. Sky on top, and each division is a soil layer with its own
   color. That color marks the division everywhere on the site. If Emi wants a different look, hers
   wins; update this line.
+- `vibes/` holds alternate looks Emi is choosing between. Each is a stylesheet loaded after
+  `css/style.css`; none are online. Once she picks, fold that one into `css/style.css`, move its fonts
+  to `fonts/`, delete `vibes/`, and update "The look" above.
 - In the data files, `divisions` lists one or more of `cultural`, `biological`, `linguistic`,
   `archaeology`, or just `all`. Adding an entry updates its own tab and the matching division pages.
 - Field school dates go out of date. If the listings look old, offer to refresh them.

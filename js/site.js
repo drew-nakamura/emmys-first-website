@@ -1,5 +1,5 @@
 // The site's name and its tabs. Change them here and every page follows.
-export const SITE_NAME = 'Hilo Anthropology Field Guide';
+export const SITE_NAME = 'UH Hilo Anthropology Guide';
 export const TABS = [
   { id: 'home', label: 'Home', href: 'index.html' },
   { id: 'fit', label: 'Find your fit', href: 'fit.html' },
@@ -7,6 +7,7 @@ export const TABS = [
   { id: 'field-schools', label: 'Field schools', href: 'field-schools.html' },
   { id: 'research', label: 'Research', href: 'research.html' },
   { id: 'history', label: 'History', href: 'history.html' },
+  { id: 'club', label: 'Club', href: 'club.html' },
   { id: 'news', label: 'News', href: 'news.html' },
   { id: 'quizzes', label: 'Quizzes', href: 'quizzes.html' },
 ];
