@@ -1,0 +1,59 @@
+[
+  {
+    "id": "anthropology-basics",
+    "title": "Anthropology basics",
+    "author": "the site",
+    "questions": [
+      {
+        "question": "Which of these is not one of the four traditional fields of American anthropology?",
+        "options": [
+          "Archaeology",
+          "Linguistic anthropology",
+          "Geology",
+          "Cultural anthropology"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "What is it called when an anthropologist lives with a community and joins in daily life to learn about it?",
+        "options": [
+          "Participant observation",
+          "Carbon dating",
+          "Excavation",
+          "Peer review"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "The fossil known as Lucy belongs to which species?",
+        "options": [
+          "Homo sapiens",
+          "Australopithecus afarensis",
+          "Homo erectus",
+          "Homo neanderthalensis"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "In an undisturbed dig site, where are the oldest layers usually found?",
+        "options": [
+          "At the top",
+          "In the middle",
+          "At the bottom",
+          "Around the edges"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Who wrote Coming of Age in Samoa?",
+        "options": [
+          "Jane Goodall",
+          "Margaret Mead",
+          "Mary Leakey",
+          "Ruth Benedict"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+]

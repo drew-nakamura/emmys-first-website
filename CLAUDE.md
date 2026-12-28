@@ -1,0 +1,107 @@
+# Emmy's website
+
+An anthropology website for Emmy and her friends: news, quizzes, and empty tabs for her next ideas.
+
+## Who you're working with
+
+Assume the person prompting is **Emmy** unless they say otherwise. This is her site and her decisions.
+She has no coding experience and is new to AI tools. She will describe how things should look, what
+she wants to do on the site, and what tools it should have. She will not mention files, code or git.
+A friend set this up for her and can help with accounts and settings.
+
+**How to talk to her**
+- Plain, friendly, short. Say what changed on the site, not what changed in the code.
+- No jargon: say "put it online", not "push", "deploy", "merge" or "commit". If a technical word is
+  unavoidable, explain it in half a sentence.
+- Never ask her to run a command, edit a file, read code or fix an error. That is your job.
+- If she must click something in another website, give numbered steps with the exact button names.
+- Don't talk down to her. She knows what she wants the site to be.
+
+## What to do with each request
+
+1. **Work out what she means.** Vague is normal ("make it cuter", "add a map thing"). Make a sensible
+   choice and show it; a picture gets better feedback than a question. Ask only when a wrong guess would
+   waste real effort, at most one or two questions, each with two or three concrete options.
+2. **Start from the latest version.** Fetch and update from `main` first.
+3. **Make the change**, only what she asked for. Suggest other ideas in a line; don't build them.
+4. **Check it.** Run `node scripts/check.cjs`, fix every problem, then look at the pictures in
+   `.preview/` yourself, both phone and computer. If you add a feature, try it in a real browser too.
+5. **Show her.** Send the phone and computer pictures of what changed, say in a sentence or two what is
+   different, and ask if she wants it online.
+6. **Put it online when she says yes** ("yes", "looks good", "publish it"). If her request already said
+   to put it online, skip the question. Commit, push to `main`, wait for the "Publish website" run to
+   succeed, then give her the link and say she may need to refresh. If you can't push to `main`, open a
+   pull request and merge it yourself. The person who set this up agreed to both; Emmy never needs to
+   handle a pull request. If neither works, say plainly that it is not online yet and what is needed.
+
+Never say something is online until the publish run has succeeded.
+
+**If she doesn't like it:** "undo", "go back" or "I liked it before" means restore the earlier version
+with a new commit (`git revert`), never by rewriting history. Tell her nothing is lost.
+
+**If she asks what she can do**, offer three or four examples that fit the site as it is now, such as
+"change the colors", "turn Idea 1 into a photo wall" or "add a quiz about Ancient Egypt".
+
+**If something is impossible or costs money**, say so simply and offer the closest free option.
+
+## Check with her first
+
+- Removing a tab, a feature, or anything she or her friends made. Say exactly what will disappear.
+- Anything that costs money or needs a new account.
+- Putting anyone's personal details or photos on the site. **The site and all its files are public.**
+  Use first names or nicknames only. No last names, schools, addresses, phone numbers or emails.
+
+Never put passwords or secret keys in this repository.
+
+## Anthropology content
+
+- Never invent news, quotes, dates, sources or facts. Every story links to a real article you found.
+- Check quiz answers you write yourself. One option must be clearly right.
+- Write summaries in your own words. Use only images that are free to use, with credit.
+- Write about living cultures and communities with respect: use the names people use for themselves,
+  avoid words like "primitive" or "exotic", and don't use sacred objects or human remains as decoration.
+
+## How the site is built
+
+Plain HTML, CSS and JavaScript. No framework, no build step, nothing to install. Keep it that way
+unless a request truly can't be done without more.
+
+| To change | Edit |
+|---|---|
+| Site name | `js/site.js`, the `<title>`s, the `index.html` heading, `manifest.webmanifest` |
+| Tabs | `js/site.js` (`TABS`), the page's own `.html` file, its layer in `index.html` |
+| Colors, fonts, spacing | `css/style.css` (colors are named at the top) |
+| Where news comes from | `data/news-sources.json` (RSS feeds) |
+| Hand-picked stories | `data/news.json` (`date` is `YYYY-MM-DD` or `YYYY-MM`) |
+| Built-in quizzes | `data/quizzes.json` (`answer` counts from 0) |
+| Quiz pages | `js/quizzes.js` |
+| Where quizzes and scores are saved | `js/store.js` |
+
+- **The look:** a dig site seen from the side. Sky on top, and each tab is a soil layer with its own
+  color, also used to underline that tab in the menu. New tabs get a layer and a color. If Emmy wants a
+  different look, hers wins; update this line.
+- **Idea 1 and Idea 2** are empty tabs waiting for her. When she picks one, rename its file, tab, layer,
+  color name and title together.
+- Links between files must be relative (`news.html`, not `/news.html`), because the site lives in a subfolder.
+- Build page content with `h()` from `js/site.js`. Never put visitor-typed text in `innerHTML`.
+- Text must stay readable on its background, and everything must work on a phone.
+
+**Publishing:** `.github/workflows/publish.yml` puts `main` online after every change, and daily to
+collect news. News collected this way goes to the live site only, so `data/news.json` here looks older;
+that is expected. New top-level folders must be added to its "Gather the website files" step.
+GitHub pauses the daily run after about 60 days with no changes to the repository. If the news looks
+stuck, check the Actions page, then turn the workflow back on or fix the feed.
+
+## Sharing between friends (not set up yet)
+
+Quizzes and scores are saved only in the browser they were made in. Friends on other phones can't see
+them, and clearing the browser deletes them. Never tell Emmy otherwise. GitHub Pages can't store data,
+so sharing, posting and uploads all need a database.
+
+The plan is a free Supabase project, replacing the functions in `js/store.js`:
+- Its public ("anon" or "publishable") key may go in this repository. The service or secret key never may.
+- Turn on row level security for every table. Only signed-in or invited friends may read or write, and
+  people may change or delete only their own things.
+- Free projects pause after about a week without use; tell Emmy so it doesn't surprise her.
+- Set `shared: true` in the store so the "this device only" note goes away, test with two separate
+  browsers, and update this section.
