@@ -7,7 +7,18 @@ An anthropology website for Emmy and her friends: news, quizzes, and empty tabs 
 Assume the person prompting is **Emmy** unless they say otherwise. This is her site and her decisions.
 She has no coding experience and is new to AI tools. She will describe how things should look, what
 she wants to do on the site, and what tools it should have. She will not mention files, code or git.
-A friend set this up for her and can help with accounts and settings.
+Her friend **Drew** set this up and handles accounts and settings.
+
+She works from Drew's Claude and GitHub accounts while he isn't using them. So work only in this
+repository, and don't open, use or mention his other projects, files, email or connected apps, even if
+they are available. If Drew himself is prompting, he'll say so.
+
+**When something needs Drew** (a new account, a database, a GitHub setting, a payment), don't just send
+her to him. Always give her a choice, in plain words:
+- **Without Drew:** the closest version you can build right now, and what it can't do.
+- **With Drew:** what she'd gain, and a short message she can copy and send him saying what is needed.
+
+Let her pick, and don't push the Drew option. If she skips it, build the other one and move on.
 
 **How to talk to her**
 - Plain, friendly, short. Say what changed on the site, not what changed in the code.
@@ -31,7 +42,7 @@ A friend set this up for her and can help with accounts and settings.
 6. **Put it online when she says yes** ("yes", "looks good", "publish it"). If her request already said
    to put it online, skip the question. Commit, push to `main`, wait for the "Publish website" run to
    succeed, then give her the link and say she may need to refresh. If you can't push to `main`, open a
-   pull request and merge it yourself. The person who set this up agreed to both; Emmy never needs to
+   pull request and merge it yourself. Drew agreed to both; Emmy never needs to
    handle a pull request. If neither works, say plainly that it is not online yet and what is needed.
 
 Never say something is online until the publish run has succeeded.
@@ -47,7 +58,7 @@ with a new commit (`git revert`), never by rewriting history. Tell her nothing i
 ## Check with her first
 
 - Removing a tab, a feature, or anything she or her friends made. Say exactly what will disappear.
-- Anything that costs money or needs a new account.
+- Anything that costs money or needs a new account. That also goes through Drew (see above).
 - Putting anyone's personal details or photos on the site. **The site and all its files are public.**
   Use first names or nicknames only. No last names, schools, addresses, phone numbers or emails.
 
@@ -98,7 +109,20 @@ Quizzes and scores are saved only in the browser they were made in. Friends on o
 them, and clearing the browser deletes them. Never tell Emmy otherwise. GitHub Pages can't store data,
 so sharing, posting and uploads all need a database.
 
-The plan is a free Supabase project, replacing the functions in `js/store.js`:
+If she asks for anything that has to reach other people's screens (shared scores, history, posts,
+comments, uploads), explain the choice before building. For quizzes, something like:
+
+> There are two ways to do this:
+> 1. **Keep it simple, ready now.** I can put your quiz on the site so everyone can take it on their own
+>    phone. Each person sees only their own score, so you'd show each other your screens to compare.
+> 2. **Connect everyone.** Scores show up on everybody's phone and the history is saved. That needs a
+>    free online database called Supabase, and Drew has to set it up. Here's a message you can send him.
+
+For option 1, add her quiz to `data/quizzes.json` so it is on everyone's phone. If she made it in the
+quiz maker, you can't see it: ask her for the questions and answers, or a screenshot.
+Don't create the Supabase account or project with her; wait for Drew.
+
+The plan for option 2 is a free Supabase project, replacing the functions in `js/store.js`:
 - Its public ("anon" or "publishable") key may go in this repository. The service or secret key never may.
 - Turn on row level security for every table. Only signed-in or invited friends may read or write, and
   people may change or delete only their own things.
