@@ -1,4 +1,4 @@
-// The building blocks shared by the division, Classes, Field schools and Research pages.
+// The building blocks shared by the division, Classes, Professors, Field schools and Research pages.
 import { h, loadJSON } from './site.js';
 
 export const divisions = await loadJSON('data/divisions.json');
@@ -28,6 +28,13 @@ export const researchCard = (r) => h('li', { class: 'card' },
   h('h3', {}, out(r.link, r.title)),
   h('p', {}, r.about),
   h('div', { class: 'tags' }, r.divisions.map(tag)));
+
+export const professorCard = (p) => h('li', { class: 'card' },
+  h('p', { class: 'meta' }, p.title),
+  h('h3', {}, out(p.link, p.name)),
+  h('p', {}, p.about),
+  p.teaches && h('p', {}, h('strong', {}, 'Teaches: '), p.teaches),
+  h('div', { class: 'tags' }, p.divisions.map(tag)));
 
 export const cards = (items, card) => h('ul', { class: 'cards' }, items.map(card));
 

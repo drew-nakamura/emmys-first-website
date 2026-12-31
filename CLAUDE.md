@@ -96,6 +96,7 @@ unless a request truly can't be done without more.
 | The menu | `js/site.js` (`TABS`, grouped by what a visitor wants: about anthropology, for students, research and news), the page's own `.html` file, and any link to it |
 | The four divisions, their definitions and branches | `data/divisions.json` (shown by `js/division.js`) |
 | Classes, field schools, research, history | `data/classes.json`, `data/field-schools.json`, `data/research.json`, `data/history.json` |
+| Professors | `data/professors.json` (from the department's [people page](https://hilo.hawaii.edu/depts/anthropology/people.php); `current: false` means retired or affiliate). Link to that page for photos, emails and offices instead of copying them. |
 | Club events | `data/club-events.json` (format is at the top of `js/club.js`; past events hide themselves) |
 | The rest of the Club page | `club.html` |
 | The "Which anthropology are you?" quiz (first on the Quizzes tab) | `data/fit.json` (questions), `js/fit.js` (results) |

@@ -12,6 +12,7 @@ export const TABS = [
   ] },
   { label: 'For students', items: [
     { id: 'classes', label: 'Classes', href: 'classes.html' },
+    { id: 'professors', label: 'Professors', href: 'professors.html' },
     { id: 'field-schools', label: 'Field schools', href: 'field-schools.html' },
     { id: 'club', label: 'Club', href: 'club.html' },
   ] },

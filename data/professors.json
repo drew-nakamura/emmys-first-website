@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Joe Genz",
+    "title": "Professor and department chair",
+    "divisions": [
+      "cultural"
+    ],
+    "about": "Voyaging and navigation in the Marshall Islands, and helping communities there bring canoe traditions back. Also works on easing tensions between recent Micronesian migrants and other communities in Hawaiʻi.",
+    "teaches": "Cultural Anthropology, Cultures of Oceania, Change in the Pacific",
+    "link": "https://hilo.hawaii.edu/faculty/joegenz/",
+    "current": true
+  },
+  {
+    "name": "Kathleen Kawelu",
+    "title": "Associate professor",
+    "divisions": [
+      "archaeology",
+      "cultural"
+    ],
+    "about": "The politics of Hawaiian archaeology, and relationships between archaeologists and the descendants of the people they study. Born and raised in Hilo.",
+    "teaches": "Cultural Anthropology, Hawaiian Culture, Internship",
+    "link": "https://hilo.hawaii.edu/depts/anthropology/KathleenKawelu.php",
+    "current": true
+  },
+  {
+    "name": "Lynn Morrison",
+    "title": "Professor and director of the Heritage Management master’s program",
+    "divisions": [
+      "biological",
+      "cultural"
+    ],
+    "about": "Women’s health, HIV/AIDS, gender and sexuality, and how people and animals interact.",
+    "teaches": "Human Evolution, Medical Anthropology, Ecological Anthropology, Culture, Sex and Gender, Applied Anthropology, Primatology",
+    "link": "https://hilo.hawaii.edu/depts/anthropology/Morrison.php",
+    "current": true
+  },
+  {
+    "name": "Christopher Reichl",
+    "title": "Professor",
+    "divisions": [
+      "cultural",
+      "linguistic"
+    ],
+    "about": "International migration, Hawaiian petroglyphs, and language learning in Vietnam.",
+    "teaches": "Cultural Anthropology, Ethnographic Field Techniques, Linguistics, Japanese Studies",
+    "link": "https://hilo.hawaii.edu/depts/anthropology/Reichl.php",
+    "current": true
+  },
+  {
+    "name": "Jillian Swift",
+    "title": "Assistant professor",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "Archaeology of Hawaiʻi and the Pacific Islands. Edits the Journal of Polynesian Archaeology and Research.",
+    "teaches": "",
+    "link": "https://hilo.hawaii.edu/directory/?person=2490",
+    "current": true
+  },
+  {
+    "name": "Peter Mills",
+    "title": "Retired professor, affiliate faculty",
+    "divisions": [
+      "archaeology"
+    ],
+    "about": "Tracing Polynesian stone tools back to where the stone came from, without damaging them. Taught at UH Hilo from 1997 to 2026.",
+    "teaches": "",
+    "link": "https://hilo.hawaii.edu/faculty/millsp/",
+    "current": false
+  },
+  {
+    "name": "Dan Brown",
+    "title": "Professor emeritus",
+    "divisions": [
+      "biological"
+    ],
+    "about": "How people’s bodies adapt to stress, and why diabetes and high blood pressure affect some groups in Hawaiʻi more than others.",
+    "teaches": "",
+    "link": "https://hilo.hawaii.edu/faculty/danbrown/",
+    "current": false
+  },
+  {
+    "name": "Suzanne Romaine",
+    "title": "Affiliate faculty",
+    "divisions": [
+      "linguistic"
+    ],
+    "about": "How languages change and how people use them, with fieldwork in Scotland, England, Papua New Guinea and Hawaiʻi.",
+    "teaches": "",
+    "link": "https://hilo.hawaii.edu/directory/?person=335",
+    "current": false
+  }
+]
