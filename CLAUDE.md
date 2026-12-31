@@ -113,6 +113,8 @@ unless a request truly can't be done without more.
   Archaeology is the soil layers. She loves the red because it is very UH Hilo and Big Island. She did
   not want rain ("ka ua") for Linguistic, or scratchy lines on the mountain. Keep to this design unless
   she asks for something else.
+- The Club page has the same shape as the field pages but its own plum color and pictures (drawn for the site).
+  The club's real photos show students' faces, so use one only after Emi says the people in it are OK with it.
 - The pictures are in `art/`. A field's picture and place name are in both `index.html` and `data/divisions.json`.
 - The site says "fields" (biological, linguistic, cultural, archaeology); the code and data say `divisions`.
 - In the data files, `divisions` lists one or more of `cultural`, `biological`, `linguistic`,

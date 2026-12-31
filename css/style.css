@@ -67,6 +67,8 @@ nav a[aria-current], nav .here { border-color: #e77d62; }
 .cultural { --soil: var(--cultural); --mark: var(--cultural-mark); }
 .archaeology { --soil: var(--archaeology); --mark: var(--archaeology-mark); }
 
+.club { --soil: #3d2f50; }
+
 /* Home: Maunakea */
 .home { background: #10332d; }
 .hero { position: relative; isolation: isolate; min-height: 776px; overflow: hidden; background: #111c32; color: var(--paper); padding: 184px var(--gutter) 135px; }
@@ -185,6 +187,15 @@ a.tag:hover { text-decoration: underline; }
 .filter.linguistic { --soil: var(--linguistic); }
 .filter.archaeology { --soil: var(--archaeology); }
 .filter[aria-pressed=true] { background: var(--soil); color: #fff; }
+
+/* Club */
+.place .actions { margin: 1.3rem 0 0; }
+.button.ghost { background: #ffffff14; border-color: #f4eee58c; color: inherit; }
+.button.ghost:hover { background: #ffffff2b; }
+.pictures .card { overflow: hidden; }
+.pictures img { display: block; width: calc(100% + 2.4rem); margin: -1.1rem -1.2rem 1rem; aspect-ratio: 16 / 9; object-fit: cover; }
+.pictures + .branches { margin-top: 2rem; }
+.credit { margin-top: 2.5rem; }
 
 /* "Which anthropology are you?" quiz */
 .fit-result:focus { outline: none; }
