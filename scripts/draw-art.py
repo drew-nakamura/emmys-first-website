@@ -109,7 +109,7 @@ def palm(x, y, h, lean):
 isle = '<path d="M250 190Q300 172 360 175T470 190Z" fill="#0a3344"/>' + ''.join(palm(*p) for p in ((290, 182, 58, -9), (322, 178, 76, 8), (352, 177, 62, -5), (385, 178, 80, 11), (420, 183, 56, 7)))
 claw = lambda x, y, s, c: f'<g transform="translate({x} {y}) scale({s})"><path d="M0 0C-14 -50 -12 -100 12 -146C16 -112 30 -92 62 -84C52 -48 30 -18 0 0Z" fill="{c}"/><path d="M0 0C-14 -50 -12 -100 12 -146M0 0C30 -18 52 -48 62 -84" stroke="#2a1711" stroke-width="3.5" fill="none"/></g>'
 canoe = claw(655, 232, 1.18, '#e9a35b') + claw(748, 232, 1.02, '#e9a35b') + '<path d="M590 214C606 238 640 246 710 246S812 238 832 208C826 248 800 262 710 262S600 250 590 214Z" fill="#2a1711"/><path d="M632 236H790" stroke="#c98a4b" stroke-width="5"/>'
-save('bay', 900, 340, '<circle cx="545" cy="120" r="46" fill="#ffcf7a" opacity=".9"/>' + isle + canoe + swell + '<rect x="50" y="192" width="190" height="148" fill="url(#f)"/>', f'<linearGradient id="f"><stop stop-color="{CULT}"/><stop offset="1" stop-color="{CULT}" stop-opacity="0"/></linearGradient>')
+save('bay', 900, 340, '<circle cx="545" cy="120" r="46" fill="#ffcf7a" opacity=".9"/>' + isle + canoe + swell + '<rect x="50" y="191" width="400" height="149" fill="url(#f)"/>', f'<linearGradient id="f"><stop offset=".3" stop-color="{CULT}"/><stop offset="1" stop-color="{CULT}" stop-opacity="0"/></linearGradient>')
 
 # --- Archaeology: a measured drawing of the soil layers
 random.seed(6)
