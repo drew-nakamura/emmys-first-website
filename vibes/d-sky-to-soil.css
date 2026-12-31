@@ -1,0 +1,35 @@
+/* Sky to soil: the night sky joined to quiet layers, one per division */
+@font-face { font-family: 'Newsreader'; src: url(fonts/newsreader-latin.woff2) format('woff2'); font-weight: 200 800; font-display: swap;  }
+@font-face { font-family: 'Newsreader'; src: url(fonts/newsreader-latin-ext.woff2) format('woff2'); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
+:root { --sky: #fff; --paper: #f4f6f9; --ink: #14233a; --soft-ink: #55637a; --line: #d5dce6; --home: #1f5f8f; --bedrock: #171316;
+  --cultural: #1f4a68; --biological: #27584f; --linguistic: #6b4a3a; --archaeology: #3d2c28; }
+.cultural { --on-soil: #fff; }
+@font-face { font-family: 'Public Sans'; src: url(fonts/public-sans-latin.woff2) format('woff2'); font-weight: 200 800; font-display: swap;  }
+@font-face { font-family: 'Public Sans'; src: url(fonts/public-sans-latin-ext.woff2) format('woff2'); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
+
+body { font-family: 'Public Sans', system-ui, sans-serif; font-size: 1rem; }
+h1, h2, .brand, .big-score, .card h3, .timeline .year { font-family: 'Newsreader', Georgia, serif; font-weight: 500; letter-spacing: -.015em; }
+h1 { font-size: clamp(2.1rem, 4.5vw, 3rem); }
+.group { font-size: 1.6rem; }
+.edge { display: none; }
+#top { width: 100%; padding: 1rem max(1.25rem, (100% - 66rem) / 2); background: #081226; color: #eef3fb; }
+nav { font-size: .95rem; } nav a { border-width: 2px; } nav a[aria-current] { font-weight: 600; border-color: currentColor; }
+.hero h1 { font-size: clamp(2.5rem, 5.6vw, 4.2rem); line-height: 1.05; max-width: 12ch; }
+.hero p { font-size: 1.1rem; max-width: 31rem; }
+.button, .filter { border-radius: 4px; font-weight: 600; border-width: 1.5px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 4px; }
+.tag { background: none; color: var(--ink); padding: 0; font-weight: 500; font-size: .88rem; display: inline-flex; align-items: center; gap: .4rem; margin-right: .6rem; }
+.tag::before { content: ''; width: .65rem; height: .65rem; background: var(--soil, var(--ink)); border-radius: 2px; }
+.tag.all { background: none; color: var(--ink); }
+.filter { border-color: var(--line); background: #fff; }
+.filter[aria-pressed=true] { border-color: var(--soil); }
+.layer:focus-visible { outline-color: var(--home); outline-offset: 2px; }
+.layer:hover h2 { text-decoration-thickness: 1.5px; }
+.layer h2 { font-size: 1.6rem; }
+
+.hero { width: 100%; margin: 0; padding-inline: max(1.25rem, (100% - 66rem) / 2); background: #0d1f39 url(art/night.svg) right bottom / cover; color: #fff; padding-block: clamp(3rem, 8vw, 6rem) clamp(7rem, 14vw, 11rem); }
+.hero .button { background: #fff; border-color: #fff; color: #14233a; }
+.layer-text { padding: 1.7rem 0; display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+.layer h2 { margin: 0; }
+@media (max-width: 40rem) { .layer-text { grid-template-columns: 1fr; } }
+.home { background: #3d2c28; }
