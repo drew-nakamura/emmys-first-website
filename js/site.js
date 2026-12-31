@@ -2,7 +2,6 @@
 export const SITE_NAME = 'UH Hilo Anthropology Guide';
 export const TABS = [
   { id: 'home', label: 'Home', href: 'index.html' },
-  { id: 'fit', label: 'Find your fit', href: 'fit.html' },
   { id: 'classes', label: 'Classes', href: 'classes.html' },
   { id: 'field-schools', label: 'Field schools', href: 'field-schools.html' },
   { id: 'research', label: 'Research', href: 'research.html' },

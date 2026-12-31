@@ -43,7 +43,7 @@ const server = http.createServer((req, res) => {
       try {
         await page.goto(`${base}fit.html`);
         for (const radio of await page.locator('input[value=linguistic], input[value="2"]').all()) await radio.check();
-        await page.click('text=See my fit');
+        await page.click('text=See my result');
         const top = await page.locator('.fit-result').innerText();
         if (top !== 'Linguistic anthropology') problems.push(`${size}: wrong fit result: ${top}`);
         await snap('fit-result');

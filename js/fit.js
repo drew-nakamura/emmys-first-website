@@ -1,4 +1,4 @@
-// The "Find your fit" quiz. Nothing anyone answers is saved or sent anywhere.
+// The "Which anthropology are you?" quiz, listed first on the Quizzes tab. Nothing anyone answers is saved or sent anywhere.
 import { h, loadJSON } from './site.js';
 import { cards, classCard, divisions } from './cards.js';
 
@@ -17,9 +17,10 @@ function ask() {
     h('h2', { class: 'group' }, 'Does this sound like you?'),
     statements.map((s, i) => h('fieldset', {}, h('legend', {}, `${picks.length + i + 1}. ${s}`),
       LEVELS.map(([text, points]) => choice(`s${i}`, points, text)))),
-    h('button', { class: 'button' }, 'See my fit'));
+    h('button', { class: 'button' }, 'See my result'));
   view.replaceChildren(
-    h('h1', {}, 'Find your fit'),
+    h('p', {}, h('a', { href: 'quizzes.html' }, 'All quizzes')),
+    h('h1', {}, 'Which anthropology are you?'),
     h('p', { class: 'lead' }, 'New to anthropology? Answer these to see which division sounds most like you and which classes to try first. There are no wrong answers, and nothing you pick is saved.'),
     form);
   scrollTo(0, 0);
@@ -36,6 +37,7 @@ function result(data) {
   const starters = classes.filter((c) => c.starter && c.campus === 'UH Hilo'
     && (c.divisions.includes('all') || c.divisions.some((x) => top.some((t) => t.id === x))));
   view.replaceChildren(
+    h('p', {}, h('a', { href: 'quizzes.html' }, 'All quizzes')),
     h('p', { class: 'meta' }, 'Your result'),
     h('h1', { class: 'fit-result', tabindex: -1 }, top.length > 1 ? `${top.map((d) => d.name).join(' + ')}` : top[0].title),
     h('p', { class: 'lead' }, fit),

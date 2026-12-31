@@ -98,7 +98,7 @@ unless a request truly can't be done without more.
 | Classes, field schools, research, history | `data/classes.json`, `data/field-schools.json`, `data/research.json`, `data/history.json` |
 | Club events | `data/club-events.json` (format is at the top of `js/club.js`; past events hide themselves) |
 | The rest of the Club page | `club.html` |
-| The "Find your fit" quiz | `data/fit.json` (questions), `js/fit.js` (results) |
+| The "Which anthropology are you?" quiz (first on the Quizzes tab, and the home page button) | `data/fit.json` (questions), `js/fit.js` (results) |
 | Colors, fonts, spacing | `css/style.css` (colors are named at the top) |
 | Where news comes from | `data/news-sources.json` (RSS feeds) |
 | Which collected stories are kept | the word lists in `scripts/fetch-news.mjs` |
