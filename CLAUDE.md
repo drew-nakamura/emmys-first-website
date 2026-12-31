@@ -93,7 +93,7 @@ unless a request truly can't be done without more.
 | To change | Edit |
 |---|---|
 | Site name | `js/site.js`, the `<title>`s, the `index.html` heading, `manifest.webmanifest` |
-| Tabs | `js/site.js` (`TABS`), the page's own `.html` file, and any link to it |
+| The menu | `js/site.js` (`TABS`, grouped by what a visitor wants: about anthropology, for students, research and news), the page's own `.html` file, and any link to it |
 | The four divisions, their definitions and branches | `data/divisions.json` (shown by `js/division.js`) |
 | Classes, field schools, research, history | `data/classes.json`, `data/field-schools.json`, `data/research.json`, `data/history.json` |
 | Club events | `data/club-events.json` (format is at the top of `js/club.js`; past events hide themselves) |
