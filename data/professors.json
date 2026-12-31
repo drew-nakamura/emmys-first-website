@@ -69,6 +69,15 @@
     "current": true
   },
   {
+    "name": "Mike Lemons",
+    "title": "Lecturer, Hawaiʻi Community College",
+    "divisions": [],
+    "about": "Teaches anthropology and social science classes.",
+    "teaches": "",
+    "link": "https://hawaii.hawaii.edu/about/directory/lecturers.php",
+    "current": true
+  },
+  {
     "name": "Peter Mills",
     "title": "Retired professor, affiliate faculty",
     "divisions": [
