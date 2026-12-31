@@ -1,62 +1,68 @@
-@font-face { font-family: Bricolage; src: url(../fonts/bricolage.woff2) format('woff2'); font-weight: 200 800; font-display: swap; }
-@font-face { font-family: Atkinson; src: url(../fonts/atkinson-400.woff2) format('woff2'); font-weight: 400; font-display: swap; }
-@font-face { font-family: Atkinson; src: url(../fonts/atkinson-700.woff2) format('woff2'); font-weight: 700; font-display: swap; }
-
+@font-face { font-family: Newsreader; src: url(../fonts/newsreader.woff2) format('woff2'); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: 'Public Sans'; src: url(../fonts/public-sans.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
 /* The letters with kahakō (ā, ē, ī, ō, ū) */
-@font-face { font-family: Bricolage; src: url(../fonts/bricolage-ext.woff2) format('woff2'); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
-@font-face { font-family: Atkinson; src: url(../fonts/atkinson-400-ext.woff2) format('woff2'); font-weight: 400; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
-@font-face { font-family: Atkinson; src: url(../fonts/atkinson-700-ext.woff2) format('woff2'); font-weight: 700; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
+@font-face { font-family: Newsreader; src: url(../fonts/newsreader-ext.woff2) format('woff2'); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
+@font-face { font-family: 'Public Sans'; src: url(../fonts/public-sans-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
 
-/* The look: a dig site seen from the side. Sky on top, each tab is a layer of soil. */
+/* The theme is "mauka to makai": evening over Maunakea, then the rainforest,
+   the Kanilehua rain, Hilo Bay, and the ground beneath. One place per division. */
 :root {
-  --sky: #dcebf0;
-  --paper: #f5f9fa;
-  --ink: #1c2b33;
-  --soft-ink: #4a5c66;
-  --line: #b9ccd4;
-  --home: #1f6f8b;
-  /* One color per division, used everywhere that division appears */
-  --cultural: #e0a030;
-  --biological: #5c6f2a;
-  --linguistic: #a3452c;
-  --archaeology: #54352c;
-  --bedrock: #2b2a2e;
+  --sky: #fff;
+  --paper: #f6f4f3;
+  --ink: #1b1a2b;
+  --soft-ink: #5a5868;
+  --line: #ddd8d8;
+  --night: #0b1533;
+  --lehua: #c8281e;
+  /* One color per division, used everywhere that division appears.
+     If you change these, change them in scripts/draw-art.py too. */
+  --biological: #1d5a40;
+  --linguistic: #9b2226;
+  --cultural: #115b78;
+  --archaeology: #4a342b;
+  --bedrock: #17100e;
+  --gutter: max(1.25rem, (100vw - 66rem) / 2);
   --page: min(100% - 2.5rem, 66rem);
+  --heading: Newsreader, Georgia, serif;
 }
 * { box-sizing: border-box; }
 html { color-scheme: light; }
-body { margin: 0; background: var(--sky); color: var(--ink); font: 1.0625rem/1.6 Atkinson, system-ui, sans-serif; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
-h1, h2, .brand, .big-score { font-family: Bricolage, system-ui, sans-serif; line-height: 1.1; text-wrap: balance; }
-h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); font-weight: 750; letter-spacing: -.02em; margin: 0 0 1.25rem; }
+body { margin: 0; background: var(--sky); color: var(--ink); font: 1rem/1.6 'Public Sans', system-ui, sans-serif; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+h1, h2, .brand, .big-score { font-family: var(--heading); font-weight: 550; line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin: 0 0 1.1rem; }
 a { color: inherit; text-underline-offset: .18em; }
-:focus-visible { outline: 3px solid var(--home); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--lehua); outline-offset: 3px; }
 
-#top { width: var(--page); margin: 0 auto; padding: 1rem 0; padding-top: max(1rem, env(safe-area-inset-top)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; }
-.brand { font-weight: 750; font-size: 1.2rem; text-decoration: none; }
-nav { display: flex; flex-wrap: wrap; gap: 0 1rem; }
-nav a { text-decoration: none; padding: .55rem 0 .3rem; border-bottom: 4px solid transparent; }
-nav a:hover { border-color: var(--line); }
-nav a[aria-current] { font-weight: 700; border-color: var(--home); }
+#top { background: var(--night); color: #fff; padding: 1rem var(--gutter); padding-top: max(1rem, env(safe-area-inset-top)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; }
+/* The four places as a stripe, mountain side to sea side */
+body:not(.home) #top { border-bottom: 6px solid; border-image: linear-gradient(90deg, var(--biological) 25%, var(--linguistic) 0 50%, var(--cultural) 0 75%, var(--archaeology) 0) 1; }
+.brand { font-size: 1.25rem; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1rem; font-size: .95rem; }
+nav a { text-decoration: none; padding: .5rem 0 .3rem; border-bottom: 3px solid transparent; }
+nav a:hover { border-color: #6f7396; }
+nav a[aria-current] { font-weight: 700; border-color: #ff6b5e; }
 
-/* Division colors */
-.cultural { --soil: var(--cultural); --on-soil: var(--ink); }
-.biological { --soil: var(--biological); --on-soil: #fff; }
-.linguistic { --soil: var(--linguistic); --on-soil: #fff; }
-.archaeology { --soil: var(--archaeology); --on-soil: #fff; }
+/* Division colors and pictures */
+.biological { --soil: var(--biological); --art: url(../art/rainforest.svg); }
+.linguistic { --soil: var(--linguistic); --art: url(../art/rain.svg); }
+.cultural { --soil: var(--cultural); --art: url(../art/bay.svg); }
+.archaeology { --soil: var(--archaeology); --art: url(../art/ground.svg); }
 
 /* Home */
-.hero { width: var(--page); margin: 0 auto; padding: clamp(2.5rem, 8vw, 5.5rem) 0 clamp(3.5rem, 9vw, 6rem); }
-.hero h1 { font-size: clamp(2.8rem, 9vw, 6rem); max-width: 13ch; }
-.hero p { max-width: 36rem; font-size: 1.2rem; margin: 0 0 1.5rem; }
-.layer { position: relative; display: block; text-decoration: none; background: var(--soil); color: var(--on-soil); }
-.layer .edge { position: absolute; left: 0; bottom: calc(100% - 1px); width: 100%; height: 32px; fill: var(--soil); }
-.layer-text { width: var(--page); margin: 0 auto; padding: 1.6rem 0 3.6rem; }
-.layer h2 { font-size: clamp(1.8rem, 5vw, 2.8rem); margin: 0 0 .3rem; }
-.layer p { margin: 0; max-width: 40rem; }
-.layer:hover h2, .layer:focus-visible h2 { text-decoration: underline; text-decoration-thickness: 3px; }
-.layer:focus-visible { outline-color: var(--on-soil); outline-offset: -8px; }
+.hero { background: #2b2a5c url(../art/evening.svg) 72% bottom / cover; color: #fff; padding: clamp(3rem, 7vw, 5.5rem) var(--gutter) clamp(12rem, 21vw, 17rem); }
+.hero h1 { font-size: clamp(2.7rem, 6vw, 4.6rem); max-width: 12ch; }
+.hero p { font-size: 1.15rem; max-width: 32rem; margin: 0 0 1.5rem; }
+.layer { display: block; text-decoration: none; }
+.layer, .banner { background: var(--soil) var(--art) right bottom / auto 100% no-repeat; color: #fff; }
+.layer { padding: 3.2rem var(--gutter); min-height: 16.5rem; display: flex; align-items: center; }
+.layer-text { max-width: 25rem; }
+.layer h2 { font-size: clamp(2rem, 4vw, 2.7rem); margin: 0 0 .4rem; }
+.layer p { margin: 0; font-size: 1.1rem; }
+.layer .place { margin-top: .9rem; font-size: .98rem; opacity: .88; }
+.layer:hover h2, .layer:focus-visible h2 { text-decoration: underline; text-decoration-thickness: 2px; }
+.layer:focus-visible { outline-color: #fff; outline-offset: -8px; }
 .bedrock { background: var(--bedrock); color: #fff; margin-top: auto; }
-.bedrock p { width: var(--page); margin: 0 auto; padding: 1.5rem 0 2.5rem; font-size: .95rem; }
+.bedrock p { width: var(--page); margin: 0 auto; padding: 1.5rem 0 2.5rem; font-size: .92rem; }
 
 /* Inside pages */
 main.page { width: var(--page); margin: 0 auto; padding: 2rem 0 3rem; }
@@ -64,11 +70,11 @@ main.page { width: var(--page); margin: 0 auto; padding: 2rem 0 3rem; }
 .note { background: #fff3d6; border: 1px solid #d9b45e; border-radius: 8px; padding: .8rem 1rem; max-width: 44rem; }
 .field { display: block; font-weight: 700; margin: 0 0 1.25rem; max-width: 32rem; }
 input:not([type=radio]) { font: inherit; font-weight: 400; color: inherit; width: 100%; padding: .65rem .8rem; border: 1.5px solid #7b929d; border-radius: 8px; background: #fff; display: block; margin-top: .3rem; }
-input[type=radio] { width: 1.25rem; height: 1.25rem; accent-color: var(--home); flex: none; margin: .2rem 0 0; }
-.button { display: inline-block; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; border: 2px solid var(--ink); border-radius: 8px; padding: .55rem 1.1rem; background: var(--ink); color: #fff; }
-.button:hover { background: #35505d; }
-.button.quiet { background: transparent; color: var(--ink); }
-.button.quiet:hover { background: #fff; }
+input[type=radio] { width: 1.25rem; height: 1.25rem; accent-color: var(--lehua); flex: none; margin: .2rem 0 0; }
+.button { display: inline-block; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; border: 1.5px solid var(--lehua); border-radius: 5px; padding: .55rem 1.1rem; background: var(--lehua); color: #fff; }
+.button:hover { background: #a61d15; }
+.button.quiet { background: transparent; color: var(--ink); border-color: var(--ink); }
+.button.quiet:hover { background: var(--paper); }
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 .title-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
 .title-row h1 { margin: 0; }
@@ -87,7 +93,7 @@ legend + * { clear: both; }
 .option { display: flex; gap: .7rem; padding: .6rem .8rem; border-radius: 8px; cursor: pointer; max-width: 40rem; overflow-wrap: anywhere; }
 .option span { min-width: 0; }
 .option:hover { background: var(--paper); }
-.option:has(:checked) { background: #fff; box-shadow: inset 0 0 0 2px var(--home); }
+.option:has(:checked) { background: #fff; box-shadow: inset 0 0 0 2px var(--lehua); }
 .maker-option { display: flex; align-items: center; gap: .7rem; max-width: 32rem; margin: .5rem 0; }
 .maker-option input:not([type=radio]) { margin: 0; }
 .maker .button { margin-top: .5rem; }
@@ -106,9 +112,9 @@ tfoot th, tfoot td { font-weight: 700; border: 0; }
 /* Division pages and lists */
 .lead { font-size: 1.15rem; max-width: 42rem; }
 .group { font-size: clamp(1.5rem, 4vw, 2rem); margin: 2.5rem 0 1rem; }
-.banner { background: var(--soil); color: var(--on-soil); }
-.banner > div { width: var(--page); margin: 0 auto; padding: clamp(2rem, 6vw, 4rem) 0; }
-.banner p { font-size: 1.2rem; max-width: 42rem; margin: 0; }
+.banner { min-height: 19rem; display: flex; align-items: center; padding: 3rem var(--gutter); }
+.banner p { font-size: 1.1rem; margin: 0; }
+.banner > div { max-width: 29rem; }
 div.page { width: var(--page); margin: 0 auto; padding: 0 0 3rem; }
 .asks { padding-left: 1.2rem; max-width: 42rem; font-size: 1.1rem; }
 .asks li { margin: .4rem 0; }
@@ -116,35 +122,35 @@ div.page { width: var(--page); margin: 0 auto; padding: 0 0 3rem; }
 .branches dt { font-weight: 700; }
 .branches dd { margin: 0; }
 .cards { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18.5rem), 1fr)); gap: 1rem; }
-.card { background: var(--paper); border-radius: 10px; padding: 1.1rem 1.2rem 1.2rem; display: flex; flex-direction: column; overflow-wrap: anywhere; }
-.card h3 { font: 700 1.25rem/1.2 Bricolage, system-ui, sans-serif; margin: .2rem 0 .5rem; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 1.1rem 1.2rem 1.2rem; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.card h3 { font: 600 1.3rem/1.2 var(--heading); margin: .2rem 0 .5rem; }
 .card p { margin: 0 0 .8rem; }
 .card .meta { margin: 0; }
 .card .when { font-weight: 700; }
 .card .tags { margin-top: auto; }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; }
-.tag { background: var(--soil); color: var(--on-soil); font-size: .9rem; font-weight: 700; line-height: 1.3; padding: .25rem .6rem; border-radius: 5px; text-decoration: none; }
+.tag { display: inline-flex; align-items: center; gap: .4rem; margin-right: .6rem; font-size: .9rem; font-weight: 600; text-decoration: none; }
+.tag::before { content: ''; width: .7rem; height: .7rem; border-radius: 2px; background: var(--soil, var(--ink)); }
 a.tag:hover { text-decoration: underline; }
-.tag.all { background: var(--ink); color: #fff; }
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0 0; }
-.filter { --soil: var(--ink); font: inherit; font-weight: 700; cursor: pointer; color: var(--ink); background: var(--paper); border: 2px solid var(--soil); border-radius: 8px; padding: .45rem .9rem; }
+.filter { --soil: var(--ink); font: inherit; font-weight: 700; cursor: pointer; color: var(--ink); background: #fff; border: 1.5px solid var(--soil); border-radius: 5px; padding: .45rem .9rem; }
 .filter.cultural { --soil: var(--cultural); }
 .filter.biological { --soil: var(--biological); }
 .filter.linguistic { --soil: var(--linguistic); }
 .filter.archaeology { --soil: var(--archaeology); }
-.filter[aria-pressed=true] { background: var(--soil); color: var(--on-soil, #fff); }
+.filter[aria-pressed=true] { background: var(--soil); color: #fff; }
 
 /* Find your fit */
 .fit-result:focus { outline: none; }
 .bars { list-style: none; padding: 0; margin: 0; max-width: 42rem; }
 .bars li { display: grid; grid-template-columns: 8.5rem 1fr 4rem; align-items: center; gap: .8rem; margin: .7rem 0; }
-.track { background: #fff; border-radius: 5px; height: 1.3rem; overflow: hidden; }
+.track { background: #ebe6e6; border-radius: 5px; height: 1.3rem; overflow: hidden; }
 .fill { display: block; height: 100%; background: var(--soil); }
 
 /* History */
 .timeline { list-style: none; padding: 0; margin: 2rem 0 0; }
 .timeline li { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; border-top: 1.5px solid var(--line); padding: 1.4rem 0; }
-.timeline .year { font: 750 1.6rem/1.1 Bricolage, system-ui, sans-serif; margin: 0; }
+.timeline .year { font: 600 1.6rem/1.1 var(--heading); margin: 0; }
 .timeline h2 { font-size: 1.4rem; margin: 0 0 .4rem; }
 .timeline p { max-width: 40rem; margin: 0 0 .7rem; }
 @media (max-width: 36rem) {
@@ -154,3 +160,9 @@ a.tag:hover { text-decoration: underline; }
 }
 main.page > .meta + .button { margin-top: 1.25rem; }
 .cards:empty { display: none; }
+
+@media (max-width: 60rem) {
+  /* Pictures move under the words */
+  .hero { background: #0b1533 url(../art/evening.svg) 72% bottom / auto 30rem no-repeat; padding-bottom: 16.5rem; }
+  .layer, .banner { min-height: 0; padding-block: 2.2rem 11.5rem; background-position: right bottom; background-size: auto 10.5rem; }
+}

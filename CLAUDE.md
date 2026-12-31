@@ -107,12 +107,13 @@ unless a request truly can't be done without more.
 | Quiz pages | `js/quizzes.js` |
 | Where quizzes and scores are saved | `js/store.js` |
 
-- **The look:** a dig site seen from the side. Sky on top, and each division is a soil layer with its own
-  color. That color marks the division everywhere on the site. If Emi wants a different look, hers
-  wins; update this line.
-- `vibes/` holds alternate looks Emi is choosing between. Each is a stylesheet loaded after
-  `css/style.css`; none are online. Once she picks, fold that one into `css/style.css`, move its fonts
-  to `fonts/`, delete `vibes/`, and update "The look" above.
+- **The look:** the theme is "mauka to makai", from the mountain to the sea. The home page starts with
+  evening over Maunakea, then each division is a place with its own color and picture: Biological is the
+  rainforest, Linguistic is the Kanilehua rain on lehua blossoms, Cultural is Hilo Bay with a voyaging
+  canoe, and Archaeology is the ground beneath. Lehua red, close to the school color, is for buttons and
+  highlights. Emi wants it professional but colorful, and clearly Hilo. If she wants a different look,
+  hers wins; update this.
+- The pictures in `art/` are drawn by `scripts/draw-art.py`. Edit and rerun it rather than the SVG files.
 - In the data files, `divisions` lists one or more of `cultural`, `biological`, `linguistic`,
   `archaeology`, or just `all`. Adding an entry updates its own tab and the matching division pages.
 - Field school dates go out of date. If the listings look old, offer to refresh them.

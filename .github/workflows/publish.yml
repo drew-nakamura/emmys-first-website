@@ -28,7 +28,7 @@ jobs:
         env:
           LIVE_SITE: ${{ steps.pages.outputs.base_url }}/
       - name: Gather the website files
-        run: mkdir _site && cp -r *.html manifest.webmanifest css js data fonts icons _site/
+        run: mkdir _site && cp -r *.html manifest.webmanifest css js data fonts icons art _site/
       - uses: actions/upload-pages-artifact@v3
       - id: deploy
         uses: actions/deploy-pages@v4

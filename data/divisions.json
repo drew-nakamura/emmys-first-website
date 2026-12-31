@@ -1,42 +1,5 @@
 [
   {
-    "id": "cultural",
-    "name": "Cultural",
-    "definition": "Cultural anthropology is the study of how people live today: what they believe, how they organize families and communities, and how they make sense of the world. Its best-known method is spending long stretches of time with a community and taking part in daily life.",
-    "questions": [
-      "How do families, friendships and communities work in different places?",
-      "What do people believe, and how do those beliefs shape what they do?",
-      "How do culture and power affect each other?"
-    ],
-    "branches": [
-      {
-        "name": "Medical anthropology",
-        "about": "How culture shapes health, illness and healing."
-      },
-      {
-        "name": "Environmental anthropology",
-        "about": "How people relate to land, ocean and climate."
-      },
-      {
-        "name": "Economic anthropology",
-        "about": "How people make, share, trade and value things."
-      },
-      {
-        "name": "Political anthropology",
-        "about": "How power, leadership and law work in different societies."
-      },
-      {
-        "name": "Cognitive and psychological anthropology",
-        "about": "How culture shapes the way people think, feel and learn."
-      },
-      {
-        "name": "Museum and visual anthropology",
-        "about": "How cultures are shown through objects, exhibits, photos and film."
-      }
-    ],
-    "title": "Cultural anthropology"
-  },
-  {
     "id": "biological",
     "name": "Biological",
     "definition": "Biological anthropology, also called physical anthropology, is the study of humans as living things: how we evolved, how our bodies vary and adapt, and how we compare with other primates.",
@@ -105,6 +68,43 @@
       }
     ],
     "title": "Linguistic anthropology"
+  },
+  {
+    "id": "cultural",
+    "name": "Cultural",
+    "definition": "Cultural anthropology is the study of how people live today: what they believe, how they organize families and communities, and how they make sense of the world. Its best-known method is spending long stretches of time with a community and taking part in daily life.",
+    "questions": [
+      "How do families, friendships and communities work in different places?",
+      "What do people believe, and how do those beliefs shape what they do?",
+      "How do culture and power affect each other?"
+    ],
+    "branches": [
+      {
+        "name": "Medical anthropology",
+        "about": "How culture shapes health, illness and healing."
+      },
+      {
+        "name": "Environmental anthropology",
+        "about": "How people relate to land, ocean and climate."
+      },
+      {
+        "name": "Economic anthropology",
+        "about": "How people make, share, trade and value things."
+      },
+      {
+        "name": "Political anthropology",
+        "about": "How power, leadership and law work in different societies."
+      },
+      {
+        "name": "Cognitive and psychological anthropology",
+        "about": "How culture shapes the way people think, feel and learn."
+      },
+      {
+        "name": "Museum and visual anthropology",
+        "about": "How cultures are shown through objects, exhibits, photos and film."
+      }
+    ],
+    "title": "Cultural anthropology"
   },
   {
     "id": "archaeology",
