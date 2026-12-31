@@ -1,7 +1,7 @@
 # UH Hilo Anthropology Guide (Emi's website)
 
 An anthropology website Emi is making for students at her school, the University of Hawaiʻi at Hilo
-(UH Hilo), and anyone curious about the field. It is built around the four divisions of anthropology:
+(UH Hilo), and anyone curious about the field. It is built around the four fields (she also calls them divisions) of anthropology:
 cultural, biological, linguistic and archaeology. Her name is spelled **Emi**. The repository and web
 address still say "emmys", which only Drew can change; the link would change with it.
 
@@ -107,13 +107,14 @@ unless a request truly can't be done without more.
 | Quiz pages | `js/quizzes.js` |
 | Where quizzes and scores are saved | `js/store.js` |
 
-- **The look:** the theme is "mauka to makai", from the mountain to the sea. The home page starts with
-  evening over Maunakea, then each division is a place with its own color and picture: Biological is the
-  rainforest, Linguistic is the Kanilehua rain on lehua blossoms, Cultural is Hilo Bay with a voyaging
-  canoe, and Archaeology is the ground beneath. Lehua red, close to the school color, is for buttons and
-  highlights. Emi wants it professional but colorful, and clearly Hilo. If she wants a different look,
-  hers wins; update this.
-- The pictures in `art/` are drawn by `scripts/draw-art.py`. Edit and rerun it rather than the SVG files.
+- **The look is Emi's own design**, which she drafted herself and handed over. The theme is "mauka to
+  makai": Maunakea at dusk, then each field is a place. Biological is the rainforest, Linguistic is
+  "Ka leo, the voice" (a red ʻapapane singing on lehua), Cultural is Hilo Bay with a voyaging canoe, and
+  Archaeology is the soil layers. She loves the red because it is very UH Hilo and Big Island. She did
+  not want rain ("ka ua") for Linguistic, or scratchy lines on the mountain. Keep to this design unless
+  she asks for something else.
+- The pictures are in `art/`. A field's picture and place name are in both `index.html` and `data/divisions.json`.
+- The site says "fields" (biological, linguistic, cultural, archaeology); the code and data say `divisions`.
 - In the data files, `divisions` lists one or more of `cultural`, `biological`, `linguistic`,
   `archaeology`, or just `all`. Adding an entry updates its own tab and the matching division pages.
 - Field school dates go out of date. If the listings look old, offer to refresh them.

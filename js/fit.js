@@ -21,7 +21,7 @@ function ask() {
   view.replaceChildren(
     h('p', {}, h('a', { href: 'quizzes.html' }, 'All quizzes')),
     h('h1', {}, 'Which anthropology are you?'),
-    h('p', { class: 'lead' }, 'New to anthropology? Answer these to see which division sounds most like you and which classes to try first. There are no wrong answers, and nothing you pick is saved.'),
+    h('p', { class: 'lead' }, 'New to anthropology? Answer these to see which field sounds most like you and which classes to try first. There are no wrong answers, and nothing you pick is saved.'),
     form);
   scrollTo(0, 0);
 }
@@ -41,7 +41,7 @@ function result(data) {
     h('p', { class: 'meta' }, 'Your result'),
     h('h1', { class: 'fit-result', tabindex: -1 }, top.length > 1 ? `${top.map((d) => d.name).join(' + ')}` : top[0].title),
     h('p', { class: 'lead' }, fit),
-    h('p', { class: 'lead' }, top.length > 1 ? 'You’re split between more than one division, which is normal. Anthropologists often mix them.' : top[0].definition),
+    h('p', { class: 'lead' }, top.length > 1 ? 'You’re split between more than one field, which is normal. Anthropologists often mix them.' : top[0].definition),
     h('h2', { class: 'group' }, 'How you picked'),
     h('ul', { class: 'bars' }, ranked.map((d) => h('li', {},
       h('a', { href: `${d.id}.html` }, d.name),

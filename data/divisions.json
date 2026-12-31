@@ -34,7 +34,9 @@
         "about": "Using DNA and proteins to trace human history."
       }
     ],
-    "title": "Biological anthropology"
+    "title": "Biological anthropology",
+    "place": "Mauka · toward the mountain",
+    "art": "art/rainforest.webp"
   },
   {
     "id": "linguistic",
@@ -67,7 +69,9 @@
         "about": "The unspoken rules of who says what, to whom and how."
       }
     ],
-    "title": "Linguistic anthropology"
+    "title": "Linguistic anthropology",
+    "place": "Ka leo · the voice",
+    "art": "art/lehua.webp"
   },
   {
     "id": "cultural",
@@ -104,7 +108,9 @@
         "about": "How cultures are shown through objects, exhibits, photos and film."
       }
     ],
-    "title": "Cultural anthropology"
+    "title": "Cultural anthropology",
+    "place": "Makai · toward the sea",
+    "art": "art/bay.webp"
   },
   {
     "id": "archaeology",
@@ -141,6 +147,8 @@
         "about": "Finding and protecting sites before land is developed. Many archaeologists work in this area."
       }
     ],
-    "title": "Archaeology"
+    "title": "Archaeology",
+    "place": "Ka honua · the earth",
+    "art": "art/soil.webp"
   }
 ]

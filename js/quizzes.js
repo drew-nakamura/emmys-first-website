@@ -13,7 +13,7 @@ function listView(quizzes) {
       h('a', { class: 'button', href: '#new' }, 'Make a quiz')),
     h('ul', { class: 'quiz-list' }, h('li', {},
       h('div', {}, h('h2', {}, 'Which anthropology are you?'),
-        h('p', { class: 'meta' }, 'New to anthropology? See which of the four divisions suits you, and which classes to try first.')),
+        h('p', { class: 'meta' }, 'New to anthropology? See which of the four fields suits you, and which classes to try first.')),
       h('div', { class: 'actions' }, h('a', { class: 'button', href: 'fit.html' }, 'Take quiz')))),
     h('h2', { class: 'group' }, 'Test your knowledge'),
     !store.shared && h('p', { class: 'note' },

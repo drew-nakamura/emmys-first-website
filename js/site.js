@@ -40,10 +40,18 @@ export async function loadJSON(path) {
 }
 
 const current = document.body.dataset.tab;
+const main = document.querySelector('main');
+main.id ||= 'main';
+const nav = h('nav', { id: 'nav', 'aria-label': 'Main' }, TABS.map((t) =>
+  h('a', { href: t.href, 'aria-current': t.id === current ? 'page' : null }, t.label)));
+const menu = h('button', { type: 'button', class: 'menu-toggle', 'aria-expanded': 'false', 'aria-controls': 'nav',
+  onclick: () => menu.setAttribute('aria-expanded', String(nav.classList.toggle('open'))) }, 'Menu ☰');
 document.querySelector('#top').append(
-  h('a', { class: 'brand', href: 'index.html' }, SITE_NAME),
-  h('nav', { 'aria-label': 'Main' }, TABS.map((t) =>
-    h('a', { href: t.href, 'aria-current': t.id === current ? 'page' : null }, t.label))),
-);
+  h('a', { class: 'skip', href: `#${main.id}`, onclick: (e) => { e.preventDefault(); main.tabIndex = -1; main.focus(); } }, 'Skip to the page'),
+  h('div', { class: 'bar' },
+    h('a', { class: 'brand', href: 'index.html' }, h('img', { src: 'art/icon.svg', alt: '' }),
+      h('span', {}, 'UH Hilo Anthropology', h('small', {}, 'Student guide'))),
+    menu, nav));
 document.body.append(h('footer', { class: 'bedrock' },
-  h('p', {}, 'Made by a UH Hilo student. This is not an official University of Hawaiʻi website.')));
+  h('p', {}, h('strong', {}, SITE_NAME), 'Made by a UH Hilo student. Not an official University of Hawaiʻi website.'),
+  h('a', { href: '#top', onclick: (e) => { e.preventDefault(); scrollTo(0, 0); } }, 'Back to the top ↑')));

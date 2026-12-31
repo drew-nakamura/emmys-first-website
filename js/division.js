@@ -11,7 +11,9 @@ const section = (title, items, card, href, more) => items.length > 0 && h('secti
   h('h2', { class: 'group' }, title), cards(items, card), h('p', {}, h('a', { href }, more)));
 
 document.querySelector('#view').append(
-  h('div', { class: `banner ${id}` }, h('div', {}, h('h1', {}, d.title), h('p', {}, d.definition))),
+  h('div', { class: `place ${id}` }, h('img', { src: d.art, alt: '' }),
+    h('div', { class: 'place-text' }, h('p', { class: 'kicker' }, d.place),
+      h('h1', {}, d.title), h('p', { class: 'definition' }, d.definition))),
   h('div', { class: 'page' },
     h('section', {}, h('h2', { class: 'group' }, 'Questions it asks'),
       h('ul', { class: 'asks' }, d.questions.map((q) => h('li', {}, q)))),
@@ -20,7 +22,7 @@ document.querySelector('#view').append(
     section('Classes at UH Hilo', mine(classes).filter((c) => c.campus === 'UH Hilo'), classCard, 'classes.html', 'See classes at every UH campus'),
     section('Research', mine(research), researchCard, 'research.html', 'See all research'),
     section('Field schools', mine(schools), schoolCard, 'field-schools.html', 'See all field schools'),
-    h('section', {}, h('h2', { class: 'group' }, 'The other divisions'),
+    h('section', {}, h('h2', { class: 'group' }, 'The other fields'),
       h('div', { class: 'tags' }, divisions.filter((x) => x.id !== id).map((x) =>
         h('a', { class: `tag ${x.id}`, href: `${x.id}.html` }, x.name))))),
 );

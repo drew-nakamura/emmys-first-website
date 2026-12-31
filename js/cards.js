@@ -2,10 +2,10 @@
 import { h, loadJSON } from './site.js';
 
 export const divisions = await loadJSON('data/divisions.json');
-const nameOf = (id) => divisions.find((d) => d.id === id)?.name ?? 'All four divisions';
+const nameOf = (id) => divisions.find((d) => d.id === id)?.name ?? 'All four fields';
 
 export const tag = (id) => (id === 'all'
-  ? h('span', { class: 'tag all' }, 'All four divisions')
+  ? h('span', { class: 'tag all' }, 'All four fields')
   : h('a', { class: `tag ${id}`, href: `${id}.html` }, nameOf(id)));
 
 const out = (href, ...text) => h('a', { href, target: '_blank', rel: 'noopener' }, ...text);
@@ -44,6 +44,6 @@ export function filtered(target, items, card, groups = [{ keep: () => true }]) {
       return mine.length ? [g.name && h('h2', { class: 'group' }, g.name), cards(mine, card)] : [];
     }).filter(Boolean));
   }
-  target.append(h('div', { class: 'filters', role: 'group', 'aria-label': 'Choose a division' }, buttons), list);
+  target.append(h('div', { class: 'filters', role: 'group', 'aria-label': 'Choose a field' }, buttons), list);
   show('');
 }
