@@ -5,6 +5,9 @@
 @font-face { font-family: Gelasio; src: url(../fonts/gelasio-italic.woff2) format('woff2'); font-style: italic; font-weight: 400 700; font-display: swap; }
 @font-face { font-family: Gelasio; src: url(../fonts/gelasio-italic-ext.woff2) format('woff2'); font-style: italic; font-weight: 400 700; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1EFF; }
 
+/* The ʻokina in headings comes from Inter, because Gelasio squeezes it into the next letter */
+@font-face { font-family: Okina; src: url(../fonts/inter.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+02BB; }
+
 /* Emi's own design. The theme is "mauka to makai": Maunakea at dusk, then one place per field. */
 :root {
   --sky: #fbf8f3;
@@ -22,7 +25,7 @@
   --archaeology: #503b32; --archaeology-mark: #94694b;
   --gutter: max(1.25rem, (100% - 1168px) / 2);
   --page: min(100% - 2.5rem, 1168px);
-  --heading: Georgia, Gelasio, "Times New Roman", serif;
+  --heading: Okina, Georgia, Gelasio, "Times New Roman", serif;
 }
 * { box-sizing: border-box; }
 html { color-scheme: light; scroll-behavior: smooth; }
